@@ -14,6 +14,8 @@ Alle drei wirken an der Planung mit und dokumentieren ihre Beiträge in Git und 
 
 Eine Web-Anwendung für die HTL planen, in der Schüler und Lehrpersonen verfügbare Geräte finden und reservieren können. Die Geräteverwaltung soll Ausgabe, Rückgabe, Zubehör und Defekte nachvollziehbar erfassen. Abgegeben wird eine umsetzbare **Planung**, keine fertige Anwendung.
 
+**Board:** [HTL-Verleih · Scrum-Board](https://github.com/users/GassnerAaron/projects/1/views/1)
+
 ## Rahmen
 
 - Drei Sprints zu je einer Woche. Kapazität für die geplante Umsetzung: 3 Personen × 2 h = **6 Teamstunden je Sprint**, insgesamt **18 Stunden**.
