@@ -33,6 +33,19 @@ Alle drei arbeiten an der Schulaufgabe mit. Jede Person dokumentiert ihre tatsä
 
 **Sprintziel zur Bestätigung im Planning:** Kundenauftrag und Kernablauf der Geräteausleihe gemeinsam beschreiben, die wichtigsten Anforderungen priorisieren und mit verlinktem Repo und Trello-Board einen prüfbaren Planungsstand für die erste Teilabgabe bereitstellen. Für die geplante Implementierung gelten drei einwöchige Sprints mit je 6 Teamstunden (18 insgesamt). Die Schulaufgabe liefert die Planung.
 
+### Geplante Arbeitsfolge am 03.12.2026
+
+Die Uhrzeiten gelten für Wien. Die Einträge sind geplante Zeitfenster.
+
+| Bis | Geplanter Schritt |
+|---|---|
+| 14:00 | Aaron moderiert die Abstimmung zu Rollen und Arbeitsweise. Alle drei klären ihre Zuständigkeiten. |
+| 14:10 | Stefan priorisiert Kundenauftrag, MVP und offene Fragen. Sebastian prüft den Ablauf und die Abhängigkeiten. |
+| 14:16 | Das Team hält die tatsächlichen Ergebnisse von Review und Retro fest. |
+| 14:20 | Das Team prüft Repo- und Trello-Links sowie den Lesezugriff für AL und BN und hält die tatsächliche Teilabgabe oder offene Blocker fest. |
+
+Nachweise werden in dieser Reihenfolge abgeglichen. Als erledigt gilt ein Punkt erst, wenn die Arbeit tatsächlich abgeschlossen und belegt ist. Codex hat das Sprintziel, die MVP-Priorisierung, die Kundenfragen sowie die Review-, Retro- und Abgabevorbereitung als Arbeitsentwürfe erstellt. Das Team bestätigt seine Entscheidungen und die Teilnahme selbst. Die Produkt-Sprints beschreiben die geplante Umsetzung der Geräteausleihe.
+
 ### Arbeitsweise und Sprint Backlog
 
 Trello führt den Arbeitsstand. Das Repo versioniert die Planungsunterlagen. Produkt-Sprints und Unterrichtskarten bleiben auf dem Board unterscheidbar. Im Planning bestätigt das Team Zeitraum, Sprintziel und Kartenauswahl. Am Ende jeder Unterrichtseinheit gleicht das Team Board und Repo mit dem tatsächlichen Stand ab. Entscheidungen werden mit Begründung und tatsächliche Beiträge mit einem Commit, einer Karte oder einem Kommentar belegt.
