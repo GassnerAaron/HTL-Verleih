@@ -6,6 +6,13 @@
 - [Trello](https://trello.com/b/mp3ohjPP/itp-sas-verleih) ist das verbindliche Arbeitsboard. Dieses private Repo enthält die versionierte Doku. Einstieg: [README](README.md) und [Projektjournal](dokumentation/Projektjournal.md).
 - Aaron Gassner ist Scrum Master, Stefan Reisinger Product Owner, Sebastian Sitz Developer. Alle drei tragen mit ihrem eigenen Konto zur Planung und Dokumentation bei.
 
+## Eigene Beiträge und Git-Konten
+
+- Vergib bei der Planung je Arbeitspaket eine zuständige Person, den erwarteten Dateipfad und ein klares Abnahmekriterium. Jede Person erstellt oder bearbeitet ihre zugewiesene Datei selbst und committet und pusht mit ihrem eigenen GitHub-Konto.
+- Der eigene Beitrag soll in GitHub dem richtigen Konto zugeordnet sein. Keine Beiträge bündeln und gesammelt über Aarons Konto pushen; keine Co-Autorenschaft eintragen, wenn sie nicht tatsächlich vorliegt.
+- Codex darf Aufgaben formulieren, Vorlagen vorschlagen und Ergebnisse prüfen. Er erstellt und pusht nicht stellvertretend persönliche Arbeitspakete vom gemeinsamen Zugang. Falls ihr über Branches arbeitet, verlinkt den eigenen Commit bzw. Pull Request auf der Trello-Karte.
+- Bei jeder weiteren Unterrichtseinheit zuerst die nächsten Aufgaben, Dateipfade und Zuständigkeiten ausgeben. Die vorhandenen gemeinsamen Entwürfe sind Referenz, kein Ersatz für die persönlichen Beiträge.
+
 ## Abfolge für jedes Arbeitspaket
 
 1. **Start:** Bestehende Trello-Karte, Sprint, Zuständigkeit und Ziel prüfen. Abhängigkeiten zuerst erledigen. Erst wenn die Arbeit tatsächlich beginnt, die Karte auf Doing setzen.
