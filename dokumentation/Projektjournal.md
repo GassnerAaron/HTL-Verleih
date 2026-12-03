@@ -68,7 +68,7 @@ Sammelreservierungen für Klassen, verlängerte Leihfristen, Rückgabeerinnerung
 
 **GPS-Entscheidung für den Planungsvorschlag:** GPS-Ortung bleibt außerhalb des MVP. Der Standort eines Geräts beantwortet weder die Frage, ob es für einen Zeitraum reserviert ist, noch ob es vollständig und einsatzbereit ist. GPS würde zusätzliche Hardware, Betriebsaufwand und Standortdaten mit sich bringen. Verfügbarkeitsstatus, Ausgabe- und Rückgabedokumentation sowie Defektsperre decken den Kernbedarf direkter ab. Eine spätere Prüfung setzt einen konkreten Kundenbedarf voraus.
 
-**Priorisierung je Story:** Der [MoSCoW-Vorschlag für US01–US09](Backlog-Priorisierung.md) enthält Einstufung und Begründung. Stefan befürwortet MoSCoW. Für ihn sind US01 und US03 Muss, US06 Soll und US07 Kann; GPS ist für diese Version ausgeschlossen. Aufwand, Abhängigkeiten und übrige Einstufungen sind noch nicht gemeinsam bestätigt.
+**Priorisierung je Story:** Der [MoSCoW-Vorschlag für US01–US09](Backlog-Priorisierung.md) enthält Einstufung und Begründung. Stefan befürwortet MoSCoW. Für ihn sind US01 und US03 Muss, US06 Soll und US07 Kann; GPS ist für diese Version ausgeschlossen. Die technische Rückmeldung von 14:00 Uhr bestätigt die Reihenfolge unter Vorbehalt der knappen Kapazität. US05 wird im ersten Sprint als Abnahmekriterium für US02 mitgeprüft, US09 wird verschoben, Abschlussprüfung und Übergabe bleiben in Sprint 3. AP 3.2 getrennt schätzen und den tatsächlich frei werdenden US09-Anteil separat bestimmen. Die Details stehen im verlinkten Priorisierungsdokument.
 
 ### Offene Kundenfragen
 
