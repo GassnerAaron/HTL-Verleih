@@ -68,6 +68,8 @@ Sammelreservierungen für Klassen, verlängerte Leihfristen, Rückgabeerinnerung
 
 **GPS-Entscheidung für den Planungsvorschlag:** GPS-Ortung bleibt außerhalb des MVP. Der Standort eines Geräts beantwortet weder die Frage, ob es für einen Zeitraum reserviert ist, noch ob es vollständig und einsatzbereit ist. GPS würde zusätzliche Hardware, Betriebsaufwand und Standortdaten mit sich bringen. Verfügbarkeitsstatus, Ausgabe- und Rückgabedokumentation sowie Defektsperre decken den Kernbedarf direkter ab. Eine spätere Prüfung setzt einen konkreten Kundenbedarf voraus.
 
+**Priorisierung je Story:** Der [MoSCoW-Vorschlag für US01–US09](Backlog-Priorisierung.md) enthält Einstufung und Begründung. Teamabstimmung und Aufwandsprüfung sind noch offen.
+
 ### Offene Kundenfragen
 
 - Wer darf reservieren oder für eine ganze Klasse anfragen? Wer bestätigt Anfragen und entscheidet bei Überschneidungen?
