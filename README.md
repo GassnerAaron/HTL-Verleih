@@ -14,7 +14,9 @@ Alle drei wirken an der Planung mit und dokumentieren ihre Beiträge in Git und 
 
 Eine Web-Anwendung für die HTL planen, in der Schüler und Lehrpersonen verfügbare Geräte finden und reservieren können. Die Geräteverwaltung soll Ausgabe, Rückgabe, Zubehör und Defekte nachvollziehbar erfassen. Abgegeben wird eine umsetzbare **Planung**, keine fertige Anwendung.
 
-**Board:** [HTL-Verleih · Scrum-Board](https://github.com/users/GassnerAaron/projects/1/views/1)
+**Arbeitsboard:** [Trello · ITP SAS Verleih](https://trello.com/b/mp3ohjPP/itp-sas-verleih)
+
+**Dokumentation:** [Projektjournal mit Rollen, Sprintstand und Abgaben](dokumentation/Projektjournal.md). Trello ist das laufende Board; GitHub enthält die versionierten Unterlagen.
 
 ## Rahmen
 
