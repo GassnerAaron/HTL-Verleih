@@ -29,6 +29,53 @@ Alle drei arbeiten an der Schulaufgabe mit. Jede Person dokumentiert ihre tatsä
 | Kundenklärung | Offen: Sammelreservierung, Langzeitverleih, Erinnerungen, Zubehör, Schäden und Datenschutz. GPS-Ortung kritisch prüfen. |
 | Product Backlog, Sprint Backlogs und Definition of Done | Auszuarbeiten; bestätigte Entscheidungen und Schätzungen hier bzw. in den verlinkten Dokumenten festhalten. |
 
+## Sprint 1 · Unterrichtseinheit 1
+
+**Sprintziel zur Bestätigung im Planning:** Kundenauftrag und Kernablauf der Geräteausleihe gemeinsam beschreiben, die wichtigsten Anforderungen priorisieren und mit verlinktem Repo und Trello-Board einen prüfbaren Planungsstand für die erste Teilabgabe bereitstellen. Für die geplante Implementierung gelten drei einwöchige Sprints mit je 6 Teamstunden (18 insgesamt). Die Schulaufgabe liefert die Planung.
+
+### Arbeitsweise und Sprint Backlog
+
+Trello führt den Arbeitsstand. Das Repo versioniert die Planungsunterlagen. Produkt-Sprints und Unterrichtskarten bleiben auf dem Board unterscheidbar. Im Planning bestätigt das Team Zeitraum, Sprintziel und Kartenauswahl. Am Ende jeder Unterrichtseinheit gleicht das Team Board und Repo mit dem tatsächlichen Stand ab. Entscheidungen werden mit Begründung und tatsächliche Beiträge mit einem Commit, einer Karte oder einem Kommentar belegt.
+
+| Unterrichtskarte | Stand und nächster Schritt |
+|---|---|
+| Team, Rollen und Arbeitsweise | Rollen sind oben bestätigt. Arbeitsweise ist beschrieben. Teamabstimmung zu Scrum-Events, Sprintziel und Definition of Done festhalten. |
+| Kundenauftrag und offene Wünsche | Kernablauf, MVP-Vorschlag und Klärungsfragen stehen unten. Rückmeldungen des Kunden und bestätigte Prioritäten nachtragen. |
+| Repo, Lesezugriff und erste Teilabgabe | Repo, README und Board-Link liegen vor. Lesezugriff für AL und BN auf beiden Systemen und tatsächliche Teams-Abgabe sind unbelegt. |
+
+### Kundenauftrag und MVP-Vorschlag
+
+Schülerinnen und Schüler sowie Lehrpersonen sollen sehen können, welche Geräte im gewünschten Zeitraum verfügbar sind, und eine Reservierung anfragen können. Die Geräteverwaltung soll Ausgabe, Rückgabe, Zubehör und Defekte nachvollziehbar erfassen. Der Kunde klärt mit dem Product Owner die offenen Regeln. AL und BN sind für die Einsicht in die Projektunterlagen vorgesehen.
+
+1. Verfügbare Geräte für den gewünschten Zeitraum anzeigen und Reservierungsanfragen erfassen. Die Verfügbarkeit ist Voraussetzung für eine brauchbare Anfrage.
+2. Ausgabe und Rückgabe einschließlich Zubehör dokumentieren. Damit bleibt nachvollziehbar, was ausgegeben und zurückgebracht wurde.
+3. Defekte Geräte sofort für weitere Ausleihen sperren. Dadurch bleibt die angezeigte Verfügbarkeit verlässlich.
+
+Sammelreservierungen für Klassen, verlängerte Leihfristen, Rückgabeerinnerungen, eine erweiterte Schadensmeldung und anonymisierte Auslastungsberichte kommen nach dem Kernablauf zur Prüfung. Reihenfolge und Umfang sind Vorschläge bis zur Bestätigung durch Team bzw. Kunden.
+
+**GPS-Entscheidung für den Planungsvorschlag:** GPS-Ortung bleibt außerhalb des MVP. Der Standort eines Geräts beantwortet weder die Frage, ob es für einen Zeitraum reserviert ist, noch ob es vollständig und einsatzbereit ist. GPS würde zusätzliche Hardware, Betriebsaufwand und Standortdaten mit sich bringen. Verfügbarkeitsstatus, Ausgabe- und Rückgabedokumentation sowie Defektsperre decken den Kernbedarf direkter ab. Eine spätere Prüfung setzt einen konkreten Kundenbedarf voraus.
+
+### Offene Kundenfragen
+
+- Wer darf reservieren oder für eine ganze Klasse anfragen? Wer bestätigt Anfragen und entscheidet bei Überschneidungen?
+- Welche Leihdauer gilt regulär? Wer genehmigt Langzeitausleihen und Verlängerungen?
+- Wann, über welchen Kanal und an wen sollen Rückgabeerinnerungen gehen?
+- Welches Zubehör muss bei Ausgabe und Rückgabe geprüft werden? Wer dokumentiert Schäden und hebt eine Defektsperre auf?
+- Welche Entlehnerdaten braucht die Geräteverwaltung, wer darf sie sehen und wie lange werden sie aufbewahrt?
+
+### Review, Retro und Teilabgabe
+
+- **Review vorbereitet.** Rollen, Planungsstand, MVP-Vorschlag und offene Fragen anhand von Journal und Trello vorstellen. Durchführung und Feedback sind unbelegt. Nach dem Termin festhalten, was gezeigt wurde, welche Rückmeldungen eingingen und welche nächsten Schritte vereinbart wurden.
+- **Retro vorbereitet.** Im Team besprechen, was in der Zusammenarbeit geholfen hat und was sich ändern soll. Durchführung ist unbelegt. Danach eine konkrete Maßnahme mit Zuständigkeit festhalten.
+- **Teilabgabe vorbereitet.** Die Links unten sind kopierfertig. Den reinen Lesezugriff für AL und BN auf Repo und Trello getrennt prüfen. Den tatsächlichen Versand in Teams mit Zeitpunkt und Nachweis dokumentieren. Der Versand ist unbelegt.
+
+~~~text
+HTL-Verleih | Unterrichtseinheit 1 | Scrum-Planung
+GitHub-Repository: https://github.com/GassnerAaron/HTL-Verleih
+Trello-Arbeitsboard: https://trello.com/b/mp3ohjPP/itp-sas-verleih
+Projektjournal: https://github.com/GassnerAaron/HTL-Verleih/blob/main/dokumentation/Projektjournal.md
+~~~
+
 ## Pro Sprint dokumentieren
 
 1. **Planning:** Zeitraum, Sprintziel, verfügbare Stunden, ausgewählte Karten und erwartetes Ergebnis.
