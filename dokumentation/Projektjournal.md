@@ -1,0 +1,46 @@
+# HTL-Verleih · Projektjournal
+
+Stand: 03.12.2026 · ITP · 4AHIT · Schuljahr 2026/27
+
+## Team und Verantwortlichkeiten
+
+| Person | Rolle | Verantwortlichkeit |
+|---|---|---|
+| Aaron Gassner | Scrum Master | Scrum-Events moderieren, Blocker sichtbar machen und nachverfolgen, Team bei der Zusammenarbeit unterstützen. |
+| Stefan Reisinger | Product Owner | Stakeholder-Wünsche klären, Produktziel und Umfang schärfen, Product Backlog ordnen. |
+| Sebastian Sitz | Developer | Technische Planung mit dem Team ausarbeiten, Stories und Akzeptanzkriterien präzisieren, Aufwand schätzen. |
+
+Alle drei arbeiten an der Schulaufgabe mit. Jede Person dokumentiert ihre tatsächlichen Beiträge über eigene Trello-Karten oder Kommentare und eigene Git-Commits. Die Rollen ersetzen nicht die Mitarbeit an der gemeinsamen Planung.
+
+## Was gehört wohin?
+
+- **[Trello](https://trello.com/b/mp3ohjPP/itp-sas-verleih):** Arbeitsboard. Je Karte: Titel, Zuständigkeit, Sprint, Status, gegebenenfalls Akzeptanzkriterien, nächste Schritte und Links zu Dokumenten oder Commits. Produktplanung und Arbeit an der Schulaufgabe unterscheidbar kennzeichnen.
+- **[GitHub](https://github.com/GassnerAaron/HTL-Verleih):** Versionierte Planungsdokumente, Projektjournal, Nachweise, Präsentation und am Ende die abgabefertigen PDFs. Die README ist der Einstieg.
+- **Teams:** Abgabe der Repo- und Board-Links ab Sprint 1; Status der tatsächlichen Abgabe separat festhalten.
+
+## Arbeitsstand Sprint 1
+
+| Eintrag | Status / Nachweis |
+|---|---|
+| Projektauftrag und Teamrollen | HTL-Verleih zugeteilt; Rollen oben dokumentiert. |
+| Infrastruktur | Privates Repo vorhanden. Repo-Einladungen an Stefan und Sebastian wurden verschickt; Annahme nicht geprüft. Vorhandenes Trello als Arbeitsboard benannt. |
+| Lesezugriff für AL und BN | Offen. Nur Lesen, keine Schreibrechte; Zugänge auf Repo und Trello getrennt verifizieren. |
+| Sprint-1-Abgabe | Nicht verifiziert. Repo- und Trello-Link in Teams erforderlich. |
+| Kundenklärung | Offen: Sammelreservierung, Langzeitverleih, Erinnerungen, Zubehör, Schäden und Datenschutz. GPS-Ortung kritisch prüfen. |
+| Product Backlog, Sprint Backlogs und Definition of Done | Auszuarbeiten; bestätigte Entscheidungen und Schätzungen hier bzw. in den verlinkten Dokumenten festhalten. |
+
+## Pro Sprint dokumentieren
+
+1. **Planning:** Zeitraum, Sprintziel, verfügbare Stunden, ausgewählte Karten und erwartetes Ergebnis.
+2. **Laufend:** Fortschritt, ergriffene Maßnahmen, Blocker, Entscheidungen mit Grund, Beiträge und Nachweise.
+3. **Review:** Was tatsächlich vorliegt, was gezeigt wurde, erhaltenes Feedback und nächste Schritte.
+4. **Retro:** Was geholfen hat, was zu verbessern ist, mindestens eine konkrete Maßnahme mit Zuständigkeit.
+5. **Teilabgabe:** Was tatsächlich abgegeben wurde, Zeitpunkt und Links. Keine Termine, Teilnahme oder Ergebnisse nachträglich erfinden.
+
+## Was bis zur Gesamtabgabe vorliegen soll
+
+- Projektauftrag, Stakeholder-Wünsche, begründete Entscheidungen und offene Fragen.
+- Product Backlog mit User Stories, Prioritäten und Akzeptanzkriterien.
+- Drei Sprint Backlogs samt Sprintzielen und geplantem Increment. Für die geplante Umsetzung: **6 Teamstunden je Sprint, 18 insgesamt**.
+- Scrum-Rollen, Events und Definition of Done; dokumentierte tatsächliche Beiträge und Nachweise aus der eigenen Sprintarbeit.
+- Textdokumente als PDF, Kurzpräsentation und eine persönliche Reflexion je Person (ca. 150 Wörter).
