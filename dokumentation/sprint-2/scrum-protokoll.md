@@ -58,3 +58,11 @@ Die Zeitfenster sind Obergrenzen. Fehlt ein PDF oder eine Teamrückmeldung, mit 
 ## Blocker und offene Bestätigungen
 
 Die beiden PDFs lagen für einen unabhängigen Abgleich beim Scrum-Protokoll nicht vor. Die fünf Meldungen sind im Team-Backlog und Sprintplan mit Quellenstellen eingeplant und das allgemeine Sprint-1-Feedback ist aus dem Backlog nachvollziehbar. Aktuelle Trello-Kartenstände, heutige Scrum-Events, Teilnahme, Entscheidungen und Abgabestatus sind noch zu bestätigen.
+
+## Abschlussstand · 10.12.2026, 14:20 Uhr (Wien)
+
+Die Unterrichtszeit für Sprint 2 ist beendet; gesichert wird der belegte Planungsstand, keine vollständige Abnahme.
+
+- **GitHub:** Die drei Einzelbeiträge liegen auf `main`: Aaron [Protokoll](https://github.com/GassnerAaron/HTL-Verleih/commit/5f63bba1ff3cbf74152cd5c63ce6f6020646a1b6), Stefan [Product Backlog](https://github.com/GassnerAaron/HTL-Verleih/commit/f968f3ec36b3bb966ee9eac76eb5065108c564d0), Sebastian [Sprintplan](https://github.com/GassnerAaron/HTL-Verleih/commit/d1d2564ca119d40144315d6a84629d76e1455bf3). Alle fünf Kundenmeldungen sind in Backlog und Sprintplan mit Quellenstellen berücksichtigt. Die Original-PDFs waren für dieses Protokoll nicht separat zugänglich. Der erste verbindliche Messgeräte-Termin und die Teamfreigabe der Muss-Vorschläge bleiben offen.
+- **Review und Retro:** Die Demo ist vorbereitet. Teilnahme, tatsächliche Durchführung, Feedback und Retro-Maßnahme sind nicht belegt. Aaron ergänzt sie nach Vorlage eines Nachweises.
+- **Trello und Abgabe:** Kartenlinks stehen in GitHub, Rücklinks und Kartenstatus konnten nicht verifiziert werden. Keine Karten geändert und keine Teams-Abgabe bestätigt. Auch Sprint-1-Abgabe, Review/Retro und Lehrkräfte-Leserechte bleiben ohne Nachweis offen.
