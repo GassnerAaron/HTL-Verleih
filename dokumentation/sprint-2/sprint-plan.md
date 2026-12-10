@@ -52,29 +52,29 @@ Der Abschlusstest prüft das Zusammenspiel der bereits abgenommenen Teile. Die P
 | 3 | Minimaler Langzeitverleih, Abschlusstest und Übergabe | 1,75–2,25 + 1,0–1,5 = 2,75–3,75 h | **4,25–5,25 h** | **0,75–1,75 h** |
 | **Gesamt** | | **11,75–12,75 h** | **16,25–17,25 h** | **0,75–1,75 h** |
 
-Sprint 1 setzt vorbereitete Testgeräte und einen einfachen Listenkatalog ohne separate Katalogpflege voraus (AP 1.1, −0,5 h). Verfügbarkeitsabfrage und Buchung verwenden dieselbe Zeitraumprüfung (AP 1.2, −0,25 h). Sprint 2 verwendet eine vorbereitete Zubehörliste und dieselbe beschriftete Checkliste für Ausgabe und Rückgabe (AP 2.1 und 2.2, jeweils −0,25 h). Sichtbare Textstatus und vorhandene Formular-Bausteine werden in AP 2.3 mitgeprüft. Scheitern die Einsparungen, liegen die ersten beiden Sprints vor einem neuen Zuschnitt bei **6,75 h** und **6,5 h**. Für diesen Fall gelten die folgenden Verschiebungsvorschläge zur Abstimmung.
+Sprint 1 setzt vorbereitete Testgeräte und einen einfachen Listenkatalog ohne separate Katalogpflege voraus (AP 1.1, −0,5 h). Verfügbarkeitsabfrage und Buchung verwenden dieselbe Zeitraumprüfung (AP 1.2, −0,25 h). Sprint 2 verwendet eine vorbereitete Zubehörliste und dieselbe beschriftete Checkliste für Ausgabe und Rückgabe (AP 2.1 und 2.2, jeweils −0,25 h). Sichtbare Textstatus und vorhandene Formular-Bausteine werden in AP 2.3 mitgeprüft. Scheitern die Einsparungen, liegen die ersten beiden Sprints vor einem neuen Zuschnitt bei **6,75 h** und **6,5 h**. Für diesen Fall hat Stefan die folgenden Verschiebungen bestätigt. Das Team prüft die Einsparungen.
 
 Je Person sind 2 h pro Sprint verfügbar. Bei gleichmäßig je 0,5 h für die gemeinsamen Zeiten bleiben je 1,5 h Paketarbeit. Vorschlag für Sprint 1: Die Person mit AP 1.1 übernimmt nach Abschluss von AP 1.2 dessen 0,25-h-Integrationstest. Sprint 2 passt mit einem Paket pro Person. Im oberen Szenario für Sprint 3 teilt das Team US08 in Anfrage (1,25 h) und Freigabe/Kollisionstests (1,0 h). Die dritte Person übernimmt Abschlusstest und Übergabe (1,5 h).
 
-### Optionen bei Überhang
+### Stefans Entscheidung bei Überhang
 
-Stefan wurde am 10.12. in Teams zu beiden Optionen und zum ersten Februartermin um Rückmeldung gebeten. Die Einsparungen sind Zielwerte und werden vor einer Zusage nachgeschätzt.
+Stefan hat am 10.12.2026 um 13:51 Uhr in Teams beiden Verschiebungen für den Fall zugestimmt, dass der jeweilige Überhang bleibt. Die Einsparungen sind Zielwerte. Das Team schätzt beide Zuschnitte nach und prüft sie gegen die 6 Personenstunden je Sprint.
 
-| Überhang | Vorschlag zur Teamabstimmung | Abnahme bei kleinerem Umfang |
+| Überhang | Von Stefan bestätigte Verschiebung bei Überhang | Abnahme bei kleinerem Umfang |
 | --- | --- | --- |
 | Produkt-Sprint 1 · **0,75 h** | Berechnung, Anzeige und Prüfung der freien Stückzahl je Gerätekategorie aus US01 in ein späteres Paket verschieben. Ziel **−0,75 h**, damit **6,0 h**. | Der Katalog zeigt für den gewählten Zeitraum weiterhin freie Einzelgeräte. Im Integrationstest bleibt nach der Buchung genau der zweite Laptop frei. Der Buchungsschutz und die barrierefreie Bedienung bleiben Teil der Abnahme. |
-| Produkt-Sprint 2 · **0,5 h** | Separate Freigabemaske für gesperrte Geräte aus US04 in ein späteres Paket verschieben. Ziel **−0,5 h**, damit **6,0 h**. Geräte bleiben bis zu einem von der Geräteverwaltung bestätigten Freigabeprozess gesperrt. | Sofortsperre, Ausschluss von Neubuchungen, Sichtbarkeit betroffener Reservierungen, Zubehörprüfung und Barrierefreiheit bleiben Teil der Abnahme. Die Freigabeprüfung wandert mit der Maske. |
+| Produkt-Sprint 2 · **0,5 h** | Separate Freigabemaske für gesperrte Geräte aus US04 in ein späteres Paket verschieben. Ziel **−0,5 h**, damit **6,0 h**. Geräte bleiben gesperrt, bis sie nach dem mit der Geräteverwaltung vereinbarten Verfahren freigegeben werden. | Sofortsperre, Ausschluss von Neubuchungen, Sichtbarkeit betroffener Reservierungen, Zubehörprüfung und Barrierefreiheit bleiben Teil der Abnahme. Die Freigabeprüfung wandert mit der Maske. |
 
-Die beiden Pakete sind vorläufig nach dem Februartermin eingeordnet. Wenn beide Pakete mit zusammen 1,25 h Zusatzaufwand in Produkt-Sprint 3 fallen, steigt die obere Schätzung auf **6,5 h**. Erst nach Freigabe und Nachschätzung wird der kleinere Umfang verbindlich.
+Die beiden verschobenen Teile sind nach dem ersten Ausleihtermin eingeordnet. Wenn beide mit zusammen 1,25 h Zusatzaufwand in Produkt-Sprint 3 fallen, steigt die obere Schätzung auf **6,5 h**. Stefan bestätigt für Produkt-Sprint 3 den Vorrang für Langzeitausleihe, Abschlusstest und Übergabe. Das Team entscheidet nach der Nachschätzung, bei welchem Sprint der kleinere Umfang nötig ist.
 
 ### Terminprüfung für die Messgeräte
 
-Die Kundenmeldung nennt **Anfang Februar 2027**. Ein verbindlicher Ausleihtermin und eine Zusage zum verfügbaren Bestand stehen aus. Als Planannahme gilt **1. Februar 2027** als frühester Bedarf und **29. Jänner 2027** als späteste abgenommene Übergabe. Dafür müssen drei verfügbare Produkt-Sprintwochen spätestens ab **11. Jänner** beginnen.
+Die Kundenmeldung nennt **Anfang Februar 2027**. Stefan bestätigt den **29. Jänner 2027 als Planungsziel für die abgenommene Übergabe**. Der **erste verbindliche Ausleihtermin im Februar** bleibt offen. Der 1. Februar dient weiterhin als früheste Annahme für die Rückwärtsplanung. Für das Übergabeziel müssen drei verfügbare Produkt-Sprintwochen spätestens ab **11. Jänner** beginnen.
 
 | Planwoche | Ergebnis auf dem Terminpfad |
 | --- | --- |
 | 11.–17. Jänner · Produkt-Sprint 1 | Katalog, Verfügbarkeit, Reservierung und Rollen abgenommen. Den tatsächlichen Gerätebestand und mögliche Kollisionen für den ersten Februartermin mit der Geräteverwaltung prüfen. |
-| 18.–24. Jänner · Produkt-Sprint 2 | Ausgabe, Rückgabe und Sperre abgenommen. Stefan und Geräteverwaltung klären vor Sprint 3 Datum, Messgerätetypen, Stückzahlen, Leihzeiträume und Genehmigungsrolle. |
+| 18.–24. Jänner · Produkt-Sprint 2 | Ausgabe, Rückgabe und Sperre abgenommen. Stefan klärt vor Sprint 3 mit Geräteverwaltung und Diplomarbeitsbetreuung das Datum, Messgerätetypen, Stückzahlen, Bestand, Leihdauer, Freigaberegel und die Zuständigkeit bei Konflikten. |
 | 25.–31. Jänner · Produkt-Sprint 3 | US08 erhält zuerst 1,75–2,25 h, Abschlusstest und Übergabe 1,0–1,5 h. Bis 29. Jänner eine mehrwöchige Reservierung mit den vereinbarten Gerätetypen und Stückzahlen durchspielen. Die Geräteverwaltung bestätigt separat, dass die benötigten Geräte am Ausleihtermin tatsächlich verfügbar und ausgabebereit sind. |
 
 **Ergebnis:** Die Umsetzung von US08 passt rechnerisch in die dritte Woche. Der Februarbedarf ist erst abgesichert, wenn Sprintwochen, Ausleihtermin, Bestand und Freigabe bestätigt sind. Fehlt vor Sprint 3 eine Voraussetzung, meldet Stefan das Terminrisiko und klärt mit der Geräteverwaltung eine manuelle Reservierung und Ausgabe als Übergang.
@@ -83,8 +83,8 @@ Die Kundenmeldung nennt **Anfang Februar 2027**. Ein verbindlicher Ausleihtermin
 
 ## Offene Schätzungen für Aaron
 
-- **Sebastian und Team:** Zuschnitt und Einsparungen aus Sprint 1/2 mit Grundgerüst und Testkonten prüfen. Bei Überhang 0,75 h bzw. 0,5 h mit Stefan neu zuschneiden.
-- **Stefan und Geräteverwaltung:** Fristen, Freigabe, Kontingent und ersten Februartermin klären. **Sebastian:** US08 und US07 nach den Regelentscheidungen separat schätzen. QR nach Wahl der Scan-Geräte und Zubehörkennzeichnung nachschätzen. Kaution und Serienfunktion haben noch keinen belastbaren Umfang.
+- **Sebastian und Team:** Zuschnitt und Einsparungen aus Sprint 1/2 mit Grundgerüst und Testkonten prüfen. Bei verbleibendem Überhang die von Stefan bestätigten Zuschnitte für 0,75 h bzw. 0,5 h nachschätzen und im Team entscheiden.
+- **Stefan mit Geräteverwaltung und Diplomarbeitsbetreuung:** Ersten Februartermin, Messgerätebedarf, Bestand, Leihdauer, Freigabe und Konfliktentscheidung klären. Kontingent für US07 separat mit der Geräteverwaltung abstimmen. **Sebastian:** US08 und US07 nach den Regelentscheidungen separat schätzen. QR nach Wahl der Scan-Geräte und Zubehörkennzeichnung nachschätzen. Kaution und Serienfunktion haben noch keinen belastbaren Umfang.
 - **Aaron und Team:** Aufwand für Abschlusstest und Übergabe in AP 3.3 bestätigen. Der frühere 1,5-h-Ansatz umfasste auch US09. Der freigewordene Auswertungsanteil ist noch offen. Frühdemo im Unterrichtsreview und Gegenlesen dieses Entwurfs einplanen.
 - **Stefan und Schul-IT:** Abnahmekriterien, Testumgebung und zuständige Abnahme für Barrierefreiheit klären. Die fünf Zuordnungen und der Budgetvorschlag stehen zur Abstimmung.
 
