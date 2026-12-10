@@ -14,9 +14,9 @@ Codex hat diesen Arbeitsstand aus den Unterlagen auf `main` und der übermittelt
 
 ## Geplante Agenda und Zuständigkeiten
 
-**Einheit 1 · Feedback und Sprint-1-Nachweise.** Zuerst `01_Scrum-Projekt_Sprint2.pdf` lesen, sobald es vorliegt. Feedback mit Repo und Trello abgleichen. Vorhandene Belege sichern und verbleibende Lücken mit Zuständigkeit erfassen.
+**Einheit 1 · Feedback, Sprint-1-Nachweise und erste Übergabe.** Zuerst `01_Scrum-Projekt_Sprint2.pdf` lesen, sobald es vorliegt. Feedback mit Repo und Trello abgleichen. Vorhandene Belege sichern und verbleibende Lücken mit Zuständigkeit erfassen. Anschließend die fünf Meldungen aus PDF 02 erfassen und die erste Priorisierung an den Developer übergeben.
 
-**Einheit 2 · Kundenmeldungen und Abschluss.** Aus `02_Sprint2_Kundenmeldungen_alle.pdf` die drei konkreten Verleihanforderungen und zwei allgemeinen Anforderungen mit Quellenstelle übernehmen. Priorisierung, betroffene Karten, Abnahmekriterien und Auswirkungen auf Aufwand und Abhängigkeiten im Team klären. Anschließend den tatsächlich erreichten Planungsstand sichern.
+**Einheit 2 · Planung und Abschluss.** Die drei Verleihanforderungen und zwei allgemeinen Anforderungen aus `02_Sprint2_Kundenmeldungen_alle.pdf` gemeinsam in die Planung übernehmen. Priorisierung, betroffene Karten, Abnahmekriterien und Auswirkungen auf Aufwand und Abhängigkeiten im Team klären. Anschließend den tatsächlich erreichten Planungsstand sichern.
 
 | Zuständig | Arbeitspaket | Erwarteter Dateipfad | Abnahme |
 |---|---|---|---|
@@ -41,7 +41,7 @@ Die Zeitfenster sind Obergrenzen. Fehlt ein PDF oder eine Teamrückmeldung, mit 
 
 ## Übergabe und Abschluss
 
-- Nach Einheit 1 festhalten, welche Sprint-1-Nachweise vorliegen, welche Rückmeldungen berücksichtigt wurden und welche Lücken bleiben.
+- Nach Einheit 1 festhalten, welche Sprint-1-Nachweise vorliegen, welche Rückmeldungen berücksichtigt wurden, welche Lücken bleiben und welche Kundenmeldungen an Sebastian übergeben wurden.
 - Nach Einheit 2 den Stand der fünf Meldungen und die zugehörigen Trello-Karten prüfen. Offene Entscheidungen und Blocker mit Zuständigkeit festhalten.
 - Falls Planning, Review oder Retro stattgefunden haben, Teilnahme, Ergebnisse, Feedback und vereinbarte Maßnahme anhand konkreter Belege festhalten.
 - Zum Ende der zweiten Einheit Repo und Board abgleichen. Eigene Commits auf GitHub prüfen und Nachweise bei den zuständigen Karten verlinken. Done setzt ein vorliegendes Ergebnis mit Nachweis voraus.
