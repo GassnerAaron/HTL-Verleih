@@ -11,6 +11,7 @@
 - Vergib bei der Planung je Arbeitspaket eine zuständige Person, den erwarteten Dateipfad und ein klares Abnahmekriterium. Jede Person erstellt oder bearbeitet ihre zugewiesene Datei selbst und committet und pusht mit ihrem eigenen GitHub-Konto.
 - Der eigene Beitrag soll in GitHub dem richtigen Konto zugeordnet sein. Keine Beiträge bündeln und gesammelt über Aarons Konto pushen; keine Co-Autorenschaft eintragen, wenn sie nicht tatsächlich vorliegt.
 - Codex darf Aufgaben formulieren, Vorlagen vorschlagen und Ergebnisse prüfen. Er erstellt und pusht nicht stellvertretend persönliche Arbeitspakete vom gemeinsamen Zugang. Falls ihr über Branches arbeitet, verlinkt den eigenen Commit bzw. Pull Request auf der Trello-Karte.
+- Für Aarons eigenes Scrum-Master-Protokoll darf Codex mit Aarons Freigabe den echten verbundenen GitHub-Zugang `GassnerAaron` verwenden. Nach jedem Push die Zuordnung auf GitHub prüfen, KI-Unterstützung nicht als rein persönliche Arbeit ausgeben und keine Autorendaten umschreiben. Arbeitsstände von Stefan und Sebastian bleiben in ihren eigenen Konten.
 - Bei jeder weiteren Unterrichtseinheit zuerst die nächsten Aufgaben, Dateipfade und Zuständigkeiten ausgeben. Die vorhandenen gemeinsamen Entwürfe sind Referenz, kein Ersatz für die persönlichen Beiträge.
 
 ## Abfolge für jedes Arbeitspaket
