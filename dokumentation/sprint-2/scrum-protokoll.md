@@ -21,8 +21,23 @@ Codex hat diesen Arbeitsstand aus den Unterlagen auf `main` und der übermittelt
 | Zuständig | Arbeitspaket | Erwarteter Dateipfad | Abnahme |
 |---|---|---|---|
 | Aaron Gassner · Scrum Master | Ablauf moderieren, Belege und Blocker abgleichen, Abschluss festhalten. | `dokumentation/sprint-2/scrum-protokoll.md` | Tatsächliche Ergebnisse, Entscheidungen, offene Punkte und Git-/Trello-Nachweise sind nachvollziehbar. |
-| Stefan Reisinger · Product Owner | Fünf Meldungen aus der Quelle erfassen, priorisieren und betroffenen Stories zuordnen. | `dokumentation/sprint-2/kundenmeldungen.md` (Vorschlag) | Alle fünf Meldungen haben Quellenstelle, begründete Priorität, Trello-Zuordnung und offene Klärungspunkte. |
-| Sebastian Sitz · Developer | Auswirkungen auf Ablauf, Sprintzuordnung, Abnahmekriterien und Aufwand prüfen. | `dokumentation/sprint-2/sprintabgleich.md` (Vorschlag) | Betroffene Arbeitspakete, Abhängigkeiten und Aufwand sind nachvollziehbar. Offene Schätzungen sind gekennzeichnet. |
+| Stefan Reisinger · Product Owner | Fünf Meldungen aus der Quelle erfassen, priorisieren und betroffenen Stories zuordnen. | `dokumentation/sprint-2/product-backlog.md` | Alle fünf Meldungen haben Quellenstelle, begründete Priorität, Trello-Zuordnung und offene Klärungspunkte. |
+| Sebastian Sitz · Developer | Auswirkungen auf Ablauf, Sprintzuordnung, Abnahmekriterien und Aufwand prüfen. | `dokumentation/sprint-2/sprint-plan.md` | Betroffene Arbeitspakete, Abhängigkeiten und Aufwand sind nachvollziehbar. Offene Schätzungen sind gekennzeichnet. |
+
+## Zeitplan für heute (10.12.)
+
+**Planannahme: zwei Unterrichtseinheiten à 50 Minuten, ohne Pause gerechnet.** Minuten relativ zum Unterrichtsbeginn, keine erfasste Ist-Zeit. Das sind je 100 Minuten eingeplante Unterrichtszeit (5 Personenstunden für drei Personen bei voller Anwesenheit). Die im Projekt geschätzten 6 Personenstunden je Produkt-Sprint betreffen die mögliche Umsetzung der App und sind davon getrennt.
+
+| Minute | Aaron · Scrum Master | Stefan · Product Owner | Sebastian · Developer | Ergebnis / Übergabe |
+|---|---|---|---|---|
+| 0–10 | Gemeinsames Planning moderieren und Rückmeldungen aus PDF 01 sammeln. | PO-relevante Rückmeldungen markieren. | Feedback zu Sprintplan und Aufwand markieren. | Gemeinsames Sprintziel, Aufgaben und fehlende Inputs. |
+| 10–30 | Vorhandene Sprint-1-Nachweise in Git und Trello prüfen, offene Punkte mit Zuständigkeit festhalten. | Eigenen Sprint-1-Beitrag mit dem Feedback abgleichen und belegte Lücken ergänzen. | Eigenen Sprint-1-Plan und Aufwand mit dem Feedback abgleichen und belegte Lücken ergänzen. | Tatsächlicher Sprint-1-Stand; unbelegte Punkte bleiben offen. |
+| 30–50 | Übergabe der Anforderungen koordinieren, fünf Einträge mit Quellenstelle prüfen. | PDF 02 lesen, drei Verleih-Meldungen und zwei allgemeine Meldungen erfassen, erste MoSCoW-Reihenfolge übergeben. | Die fünf Meldungen mit Stories und Abhängigkeiten abgleichen, offene Punkte markieren. | Sebastian hat die priorisierte Liste spätestens zum Ende von Einheit 1. |
+| 50–70 | Blocker klären und Entscheidungen samt Auswirkungen auf das Sprintziel festhalten. | MoSCoW und Backlog-Zuordnung begründen, offene Kundenfragen festhalten. | Akzeptanzkriterien, Arbeitspakete und Aufwand ergänzen; Überhang für Folgesprint kennzeichnen. | Priorisiertes Backlog und angepasster Sprintplan liegen als Entwurf vor. |
+| 70–85 | Git und Trello abgleichen, Nachweise für das Abschlussgespräch sammeln. | Eigenen Stand committen und Karte mit Commit verlinken. | Eigenen Stand committen und Karte mit Commit verlinken. | Prüfbare Nachweise je Person; keine fremden Commits. |
+| 85–100 | Kurzes Review und Retro moderieren, Entscheidungen und offene Punkte protokollieren, Stand sichern. | Prioritäten und offene Kundenpunkte vorstellen. | Plan und Aufwandsänderungen vorstellen. | Tatsächlichen Stand sichern. Done nur mit Ergebnis und Nachweis. |
+
+Die Zeitfenster sind Obergrenzen. Fehlt ein PDF oder eine Teamrückmeldung, mit belegten Aufgaben parallel weiterarbeiten und den offenen Punkt mit Zuständigkeit festhalten, statt ihn als erledigt zu buchen.
 
 ## Übergabe und Abschluss
 
