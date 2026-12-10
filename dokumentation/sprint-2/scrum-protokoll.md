@@ -48,6 +48,13 @@ Die Zeitfenster sind Obergrenzen. Fehlt ein PDF oder eine Teamrückmeldung, mit 
 - Falls Planning, Review oder Retro stattgefunden haben, Teilnahme, Ergebnisse, Feedback und vereinbarte Maßnahme anhand konkreter Belege festhalten.
 - Zum Ende der zweiten Einheit Repo und Board abgleichen. Eigene Commits auf GitHub prüfen und Nachweise bei den zuständigen Karten verlinken. Done setzt ein vorliegendes Ergebnis mit Nachweis voraus.
 
+## Belegter Zwischenstand vor dem Abschluss
+
+- [Stefans Product Backlog](product-backlog.md) ([Commit `f968f3e`](https://github.com/GassnerAaron/HTL-Verleih/commit/f968f3ec36b3bb966ee9eac76eb5065108c564d0)) und [Sebastians Sprintplan](sprint-plan.md) ([Commit `d1d2564`](https://github.com/GassnerAaron/HTL-Verleih/commit/d1d2564)) liegen auf `main`. Beide Dokumente ordnen die fünf Meldungen mit Seitenangaben zu: QR/Kaution, Messgeräte ab Februar, Klassenreservierungen, frühere Demo und Barrierefreiheit. Stefans Bericht zur Klassenrückschau in PDF 01 benennt insbesondere Review/Retro, Kriterien und Schätzungen, Board und persönliche Git-Nachweise. Die Original-PDFs wurden für dieses Protokoll nicht separat eingesehen.
+- Laut Sebastians dokumentierter Teams-Rückmeldung hat Stefan um 13:51 die vorgeschlagenen Verschiebungen bei Überhang und den Vorrang für Langzeitausleihe, Abschlusstest und Übergabe bestätigt. **29. Jänner 2027 ist das Planungsziel für die Übergabe**, kein bestätigter Ausleihtermin. Stefan klärt den ersten Februartermin und den Bestand. Die Muss-Vorschläge für US08, US10 und US11 bleiben bis zur Teamfreigabe als Vorschläge gekennzeichnet.
+- **Demo fürs Review:** Mit einem Testgerät die geplante Reservierung, Ausgabe und Rückgabe mit fehlendem Zubehör anhand von Board und Planungsunterlagen zeigen. Danach festhalten, was tatsächlich gezeigt wurde, wer dabei war und welches Feedback kam. In der Retro eine konkrete Verbesserung mit Zuständigkeit festhalten. Dieser Ablauf ist eine Vorbereitung, kein Durchführungsnachweis.
+- Die Teamdokumente liegen auf GitHub. Rücklinks auf den Trello-Karten, tatsächliche Durchführung von Review und Retro, Teilnahme sowie Teams-Abgabe sind noch gesondert zu prüfen.
+
 ## Blocker und offene Bestätigungen
 
-Die beiden PDFs liegen für diesen Arbeitsstand noch nicht vor. Das blockiert die Prüfung des Sprint-1-Feedbacks und die quellenbasierte Einplanung der fünf Kundenmeldungen. Der Abgleich vorhandener Sprint-1-Unterlagen ist möglich. Aktuelle Trello-Kartenstände, heutige Scrum-Events, Teilnahme, Entscheidungen und Abgabestatus sind noch zu bestätigen.
+Die beiden PDFs lagen für einen unabhängigen Abgleich beim Scrum-Protokoll nicht vor. Die fünf Meldungen sind im Team-Backlog und Sprintplan mit Quellenstellen eingeplant und das allgemeine Sprint-1-Feedback ist aus dem Backlog nachvollziehbar. Aktuelle Trello-Kartenstände, heutige Scrum-Events, Teilnahme, Entscheidungen und Abgabestatus sind noch zu bestätigen.
