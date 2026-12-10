@@ -1,6 +1,6 @@
 # Sprintplan und Aufwand · HTL-Verleih
 
-**Unterrichts-Sprint 2 · 10.12.2026 · Technischer Arbeitsentwurf für Sebastian Sitz, mit Codex erstellt.** Der Plan beschreibt drei mögliche Produkt-Sprints mit je 6 Personenstunden. Grundlage sind die beiden Kurs-PDFs aus Teams, der bisherige Sprintplan und die Trello-Karten. Stefan schlägt US08, US10 und US11 als Muss vor. Die Teamfreigabe für diese Vorschläge und die übrigen offenen Prioritäten steht aus. Stundenwerte und Zuschnitte sind Planungsannahmen.
+**Unterrichts-Sprint 2 · 10.12.2026 · Technischer Abschlussstand für Sebastian Sitz, mit Codex erstellt.** Der Plan beschreibt drei mögliche Produkt-Sprints mit je 6 Personenstunden. Grundlage sind die beiden Kurs-PDFs aus Teams, der bisherige Sprintplan und die Trello-Karten. Stefan schlägt US08, US10 und US11 als Muss vor. Die Teamfreigabe für diese Vorschläge und die übrigen offenen Prioritäten steht aus. Stundenwerte und Zuschnitte sind Planungsannahmen.
 
 ## Rückblick auf Unterrichts-Sprint 1
 
@@ -85,7 +85,15 @@ Die Kundenmeldung nennt **Anfang Februar 2027**. Stefan bestätigt den **29. Jä
 
 - **Sebastian und Team:** Zuschnitt und Einsparungen aus Sprint 1/2 mit Grundgerüst und Testkonten prüfen. Bei verbleibendem Überhang die von Stefan bestätigten Zuschnitte für 0,75 h bzw. 0,5 h nachschätzen und im Team entscheiden.
 - **Stefan mit Geräteverwaltung und Diplomarbeitsbetreuung:** Ersten Februartermin, Messgerätebedarf, Bestand, Leihdauer, Freigabe und Konfliktentscheidung klären. Kontingent für US07 separat mit der Geräteverwaltung abstimmen. **Sebastian:** US08 und US07 nach den Regelentscheidungen separat schätzen. QR nach Wahl der Scan-Geräte und Zubehörkennzeichnung nachschätzen. Kaution und Serienfunktion haben noch keinen belastbaren Umfang.
-- **Aaron und Team:** Aufwand für Abschlusstest und Übergabe in AP 3.3 bestätigen. Der frühere 1,5-h-Ansatz umfasste auch US09. Der freigewordene Auswertungsanteil ist noch offen. Frühdemo im Unterrichtsreview und Gegenlesen dieses Entwurfs einplanen.
+- **Aaron und Team:** Aufwand für Abschlusstest und Übergabe in AP 3.3 bestätigen. Der frühere 1,5-h-Ansatz umfasste auch US09. Der freigewordene Auswertungsanteil ist noch offen. Ergebnis der Frühdemo und endgültige Teamabstimmung festhalten.
 - **Stefan und Schul-IT:** Abnahmekriterien, Testumgebung und zuständige Abnahme für Barrierefreiheit klären. Die fünf Zuordnungen und der Budgetvorschlag stehen zur Abstimmung.
+
+## Abschlussstand des technischen Beitrags
+
+Das [Änderungsprotokoll als PDF](aenderungsprotokoll.pdf) fasst die fünf Kundenmeldungen, ihren Einfluss auf die Sprintplanung sowie offene Entscheidungen zusammen. Stefans [Product Backlog](product-backlog.md) und Aarons [Scrum-Protokoll](scrum-protokoll.md) halten die übrigen Teambeiträge fest. Aaron hat den Sprintplan und die Entscheidungen zum Überhang im Scrum-Protokoll referenziert. Die endgültige Teamfreigabe der Muss-Vorschläge und der nachzuschätzenden Umfänge steht aus.
+
+**Vorlage für die Frühdemo (US10).** In der Planung zwei Test-Laptops für denselben Zeitraum ansetzen. Nach der ersten Buchung die geänderte Verfügbarkeit zeigen. Einen konkurrierenden Buchungsversuch abweisen und mit dem zweiten Testkonto prüfen, dass fremde Buchungen verborgen bleiben. Das gebuchte Gerät mit Ladekabel ausgeben und ohne Kabel zurücknehmen. Das Fehlteil und eine beispielhafte Gerätesperre in den Planungsunterlagen zeigen. Zum Schluss US08 mit der geplanten Übergabe am 29. Jänner und den offenen Angaben zur ersten Ausleihe vorstellen. Die tatsächliche Durchführung und das Feedback gehören ins Scrum-Protokoll.
+
+**Übergabe in die weitere Planung.** Auf [US08](https://trello.com/c/Igc8p9UJ) stehen Ausleihe, Rückgabe bzw. Leihdauer und der verfügbare Bestand je Gerätetyp als offen. Stefan klärt Termin und Bedarf mit der Diplomarbeitsbetreuung sowie den ausgabebereiten Bestand mit der Geräteverwaltung. Erst nach dieser Rückmeldung kann das Team die tatsächliche Geräteverfügbarkeit prüfen. Für die Produkt-Sprints bleiben außerdem die Nachschätzung der zwei Überhang-Optionen und die Abnahmebedingungen für Barrierefreiheit offen. Aaron dokumentiert durchgeführte Scrum-Events, vereinbarte Maßnahmen und den tatsächlichen Abgabestatus.
 
 [Trello · Unterricht 2, Sprintplanung](https://trello.com/c/aTqIbKWt) · [Scrum-Protokoll Sprint 2](scrum-protokoll.md)
