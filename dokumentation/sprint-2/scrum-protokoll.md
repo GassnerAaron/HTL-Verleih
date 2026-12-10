@@ -37,6 +37,8 @@ Codex hat diesen Arbeitsstand aus den Unterlagen auf `main` und der übermittelt
 | 70–85 | Git und Trello abgleichen, Nachweise für das Abschlussgespräch sammeln. | Eigenen Stand committen und Karte mit Commit verlinken. | Eigenen Stand committen und Karte mit Commit verlinken. | Prüfbare Nachweise je Person; keine fremden Commits. |
 | 85–100 | Kurzes Review und Retro moderieren, Entscheidungen und offene Punkte protokollieren, Stand sichern. | Prioritäten und offene Kundenpunkte vorstellen. | Plan und Aufwandsänderungen vorstellen. | Tatsächlichen Stand sichern. Done nur mit Ergebnis und Nachweis. |
 
+**Heute fix (Wien):** Zwischencheck um 14:00, Abschluss um 14:20. Die relativen Minuten bleiben Richtwerte; ohne bestätigten Unterrichtsbeginn oder genaue Pausenzeit wird kein absoluter Start oder eine Ist-Zeit eingetragen.
+
 Die Zeitfenster sind Obergrenzen. Fehlt ein PDF oder eine Teamrückmeldung, mit belegten Aufgaben parallel weiterarbeiten und den offenen Punkt mit Zuständigkeit festhalten, statt ihn als erledigt zu buchen.
 
 ## Übergabe und Abschluss
