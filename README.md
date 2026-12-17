@@ -29,7 +29,7 @@ Die folgenden Unterlagen zeigen den dokumentierten Arbeitsstand. Der [Scrum-Stan
 | [Sprintplan als PDF](dokumentation/sprint-3/sprint-plan.pdf) | Sebastian Sitz · [Arbeitspakete, Kapazität und Demo](dokumentation/sprint-3/sprint-plan.md). |
 | [Review und Retro als PDF](dokumentation/sprint-3/review-retro.pdf) | Sprint 3 mit bestätigter Zusammenfassung und Retro-Maßnahme. Für Sprint 1 und 2 sind die Nachweise offen. Quellen sind die Protokolle für [Sprint 1](dokumentation/sprint-1/scrum-protokoll.md), [Sprint 2](dokumentation/sprint-2/scrum-protokoll.md) und [Sprint 3](dokumentation/sprint-3/scrum-protokoll.md). |
 | [Endpräsentation als PDF](dokumentation/sprint-3/praesentation.pdf) | Fünf Minuten mit allen drei Sprechrollen. Folie 4 verlinkt das Live-Board. [Gemeinsame Probe](https://trello.com/c/ssuZQwq5) noch zu bestätigen. |
-| [Persönliche Reflexionen](https://trello.com/c/2vJyuW6Q) | Je ein PDF in eigenen Worten mit eigenem Commit. Die Nachweise sind noch zu ergänzen. |
+| [Persönliche Reflexionen](https://trello.com/c/2vJyuW6Q) | [Sebastian Sitz (PDF)](dokumentation/sprint-3/reflexion-sebastian-sitz.pdf) · Jede Person legt ihre Reflexion mit einem eigenen Commit ab. |
 
 Frühere Grundlagen: [Kundenauftrag und MoSCoW](dokumentation/sprint-1/kundenauftrag-moscow.md), [ursprünglicher Aufwandsplan](dokumentation/sprint-1/sprintplan-aufwand.md) und [Backlog-Priorisierung](dokumentation/Backlog-Priorisierung.md). Für Änderungen ab Sprint 2 gelten die oben verlinkten neueren Planungsstände. [Abschlusskarte und Abgabeprüfung](https://trello.com/c/nLp6Kat5).
 
