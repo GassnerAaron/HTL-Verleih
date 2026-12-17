@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -15,47 +15,82 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2333 >>
+<< /Length 2034 >>
 stream
 0.97 0.98 0.97 rg 0 0 900 510 re f
 0.02 0.28 0.26 rg 0 497 900 13 re f
 0.05 0.15 0.21 rg BT /F2 13 Tf 38 460 Td (HTL-VERLEIH     /     GRUPPE 4     /     17.12.2026) Tj ET
-0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (SCRUM MASTER    /    OFFENE NACHWEISE) Tj ET
-0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (Review und Retro der drei Unterrichts-Sprints) Tj ET
+0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (SCRUM MASTER    /    NACHWEISSTAND) Tj ET
+0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (Review und Retro der Unterrichts-Sprints) Tj ET
 0.79 0.84 0.82 RG 38 368 m 858 368 l S
 0.02 0.35 0.31 rg BT /F2 16 Tf 38 342 Td (Sprint 1 \267 03.12.) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 342 Td (Belegt sind Rollen, Kundenauftrag und der technische Abgleich.) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 320 Td (Review, Teilnahme, Feedback, Retro und Ma\337nahme sind unbelegt.) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 298 Td (Quelle: sprint-1/scrum-protokoll.md und Trello-Karte 28.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 342 Td (Rollen, Auftrag und technischer Abgleich sind dokumentiert.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 320 Td (F\374r Review, Teilnahme, Feedback und Retro-Ma\337nahme fehlt ein Beleg.) Tj ET
 0.79 0.84 0.82 RG 38 291.75 m 858 291.75 l S
 0.02 0.35 0.31 rg BT /F2 16 Tf 38 265.75 Td (Sprint 2 \267 10.12.) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 265.75 Td (Karte 31 verlinkt das Beispiel mit fehlendem Ladekabel. Der Kommentar) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 243.75 Td (best\344tigt die Vorbereitung. Durchf\374hrung und Feedback sind offen.) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 221.75 Td (Offene Termine mit dem tats\344chlichen Datum nachholen.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 265.75 Td (Auf Karte 31 steht die vorbereitete Demo mit fehlendem Ladekabel.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 243.75 Td (Review-Feedback und Retro-Ma\337nahme sind in der Checkliste offen.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 221.75 Td (Die Karte steht auf Done. Die Teams-Teilabgabe bleibt unbest\344tigt.) Tj ET
 0.79 0.84 0.82 RG 38 215.5 m 858 215.5 l S
 0.02 0.35 0.31 rg BT /F2 16 Tf 38 189.5 Td (Sprint 3 \267 17.12.) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 189.5 Td (F\374r das Review sind Plan, Board und Pr\344sentation vorgesehen.) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 167.5 Td (Teilnahme, gezeigter Stand, Feedback und Entscheidungen sind offen.) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 145.5 Td (In der Retro eine konkrete Verbesserung mit Zust\344ndigkeit vereinbaren.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 189.5 Td (Aaron Gassner best\344tigte die Besprechung mit Stefan Reisinger und) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 167.5 Td (Sebastian Sitz. Die Ergebnisse stehen auf Seite 2.) Tj ET
 0.79 0.84 0.82 RG 38 139.25 m 858 139.25 l S
-0.02 0.35 0.31 rg BT /F2 16 Tf 38 113.25 Td (Je Sprint erg\344nzen) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 113.25 Td (Datum, Teilnehmende, gezeigte Ergebnisse, Feedback und Beschluss.) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 91.25 Td (F\374r die Retro Beobachtung, Ma\337nahme, Zust\344ndigkeit und Beleg erg\344nzen.) Tj ET
-0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Arbeitsstand mit Codex \267 Durchf\374hrung und Abgabe sind f\374r alle drei Sprints unbest\344tigt.) Tj ET
-0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (1 / 1) Tj ET
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 113.25 Td (Quellen) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 113.25 Td (Jeweiliges scrum-protokoll.md unter dokumentation/sprint-1 bis sprint-3.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 91.25 Td (Trello-Karten 28 und 31 sowie der Sprint-3-Plan erg\344nzen die Protokolle.) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Gruppe 4 \267 Stand 17.12.2026 \267 Mit Codex zusammengefasst) Tj ET
+0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (1 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2336 >>
+stream
+0.97 0.98 0.97 rg 0 0 900 510 re f
+0.02 0.28 0.26 rg 0 497 900 13 re f
+0.05 0.15 0.21 rg BT /F2 13 Tf 38 460 Td (HTL-VERLEIH     /     GRUPPE 4     /     17.12.2026) Tj ET
+0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (UNTERRICHTS-SPRINT 3    /    GRUPPE 4) Tj ET
+0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (Review und vereinbarte Verbesserung) Tj ET
+0.79 0.84 0.82 RG 38 368 m 858 368 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 342 Td (Review) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 342 Td (Alle f\374nf Kundenmeldungen sind eingeplant oder begr\374ndet verschoben.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 320 Td (US08, US10 und US11 sind als Muss best\344tigt. Messger\344te f\374r Februar) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 298 Td (haben Vorrang vor Sammelanfragen und Nutzungsauswertung.) Tj ET
+0.79 0.84 0.82 RG 38 291.75 m 858 291.75 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 265.75 Td (Planabgleich) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 265.75 Td (Der Plan umfasst 16,25 bis 17,25 von 18 Personenstunden. Die dritte) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 243.75 Td (Produktliste auf Trello bildet Langzeitausleihe, Abschlusstest und) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 221.75 Td (\334bergabe ab. Die Testger\344te-Demo ist als Ablauf vorbereitet.) Tj ET
+0.79 0.84 0.82 RG 38 215.5 m 858 215.5 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 189.5 Td (Retrospektive) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 189.5 Td (Klare Rollen, gemeinsame Priorisierung und gegenseitige Kontrolle) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 167.5 Td (halfen beim Erkennen von Abweichungen. Entscheidungen sollen) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 145.5 Td (fr\374her dokumentiert werden.) Tj ET
+0.79 0.84 0.82 RG 38 139.25 m 858 139.25 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 113.25 Td (Ma\337nahme) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 113.25 Td (Aaron Gassner pr\374ft am Ende jeder Einheit die Trello-Checklisten,) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 91.25 Td (Git-Commits und Dokumentation auf \334bereinstimmung.                  ) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 69.25 Td (                                         ) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Von Aaron best\344tigte Zusammenfassung \267 Vorf\374hrung, Kundenfeedback und Abgabe offen) Tj ET
+0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (2 / 2) Tj ET
 endstream
 endobj
 xref
-0 7
+0 9
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000115 00000 n 
-0000000212 00000 n 
-0000000314 00000 n 
-0000000450 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+0000002541 00000 n 
+0000002677 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<< /Size 9 /Root 1 0 R >>
 startxref
-2834
+5064
 %%EOF
