@@ -52,7 +52,7 @@ Zielvorschlag für das Planning: Ein anderes Team kann die Geräteausleihe anhan
 
 ### Nachweisprüfung vor der Abgabe
 
-- Auf der [Reflexionskarte](https://trello.com/c/2vJyuW6Q) ist [Sebastians eigene Reflexion](reflexion-sebastian-sitz.pdf) mit [Commit 300f8d6](https://github.com/GassnerAaron/HTL-Verleih/commit/300f8d6b94a0e1ead3778b25e87f2d3cb21dad98) belegt. Bei diesem Abgleich fehlen die eigenen PDF-Nachweise von Aaron und Stefan.
+- Auf der [Reflexionskarte](https://trello.com/c/2vJyuW6Q) ist [Sebastians eigene Reflexion](reflexion-sebastian-sitz.pdf) mit [Commit 300f8d6](https://github.com/GassnerAaron/HTL-Verleih/commit/300f8d6b94a0e1ead3778b25e87f2d3cb21dad98) belegt. Der Abschlussabgleich bestätigt außerdem [Stefans eigene Reflexion](reflexion-stefan-reisinger.pdf) in seinem [Commit 6c43ff9](https://github.com/GassnerAaron/HTL-Verleih/commit/6c43ff98a165a9ccaa81a67a7d2e3b4b0465c895). Aarons eigener PDF-Nachweis sowie der Nachweis der gemeinsamen Probe und der Teams-Gesamtabgabe sind in den geprüften Quellen weiterhin nicht belegt.
 - Die Mitgliederliste des Boards führt Jürgen Altermüller und Christoph Brandner mit der Rolle `member`. Damit ist die Mitgliedschaft belegt. Eine Beschränkung auf Lesen ist auf Trello und GitHub noch nicht bestätigt.
 - Die Endpräsentation enthält die drei Sprechrollen, fünf Minuten Gesamtzeit und den Link zum Live-Board auf Folie 4. Die gemeinsame Probe steht zur Bestätigung aus.
 
