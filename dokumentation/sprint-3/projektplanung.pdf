@@ -1,0 +1,204 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2164 >>
+stream
+0.97 0.98 0.97 rg 0 0 900 510 re f
+0.02 0.28 0.26 rg 0 497 900 13 re f
+0.05 0.15 0.21 rg BT /F2 13 Tf 38 460 Td (HTL-VERLEIH     /     GRUPPE 4     /     17.12.2026) Tj ET
+0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (\334BERGABE    /    PLANUNGSENTWURF) Tj ET
+0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (Ger\344teausleihe an der HTL) Tj ET
+0.79 0.84 0.82 RG 38 368 m 858 368 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 342 Td (Auftrag) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 342 Td (Sch\374ler und Lehrpersonen finden freie Ger\344te und reservieren sie.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 320 Td (Die Verwaltung erfasst Zubeh\366r, Sch\344den und Sperren.) Tj ET
+0.79 0.84 0.82 RG 38 291.75 m 858 291.75 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 265.75 Td (Zusammenarbeit) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 265.75 Td (Aaron Gassner moderiert als Scrum Master. Stefan Reisinger priorisiert) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 243.75 Td (als Product Owner. Sebastian Sitz pr\374ft als Developer Aufwand und Tests.) Tj ET
+0.79 0.84 0.82 RG 38 215.5 m 858 215.5 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 189.5 Td (Arbeitsweise) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 189.5 Td (Im Planning Ziel und Karten ausw\344hlen. Fortschritt und Blocker am Board) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 167.5 Td (abgleichen. Im Review Ergebnisse pr\374fen, in der Retro Verbesserungen) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 145.5 Td (vereinbaren. Git dokumentiert Entscheidungen und Nachweise.) Tj ET
+0.79 0.84 0.82 RG 38 139.25 m 858 139.25 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 113.25 Td (Definition of Done) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 113.25 Td (Kriterien, Berechtigungen, Integration und Barrierefreiheit pr\374fen.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 91.25 Td (Vorf\374hrbaren Stand und Testergebnisse belegen. F\374r die Schulplanung) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 69.25 Td (Unterlagen gegenlesen, Git-Nachweis und Karte abgleichen.) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Mit Codex erstellte Zusammenfassung \267 Quellen im Repo unter dokumentation/sprint-2/) Tj ET
+0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (1 / 5) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2282 >>
+stream
+0.97 0.98 0.97 rg 0 0 900 510 re f
+0.02 0.28 0.26 rg 0 497 900 13 re f
+0.05 0.15 0.21 rg BT /F2 13 Tf 38 460 Td (HTL-VERLEIH     /     GRUPPE 4     /     17.12.2026) Tj ET
+0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (PRODUKTPLAN    /    KERNABLAUF) Tj ET
+0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (Backlog und Abnahme f\374r Sprint 1 und 2) Tj ET
+0.79 0.84 0.82 RG 38 368 m 858 368 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 342 Td (S1 \267 Katalog) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 342 Td (US01 \267 AP 1.1 \267 1,25 h. Zwei Laptops erscheinen im Katalog.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 320 Td (Ein verkehrter Zeitraum erzeugt eine verst\344ndliche Fehlermeldung.) Tj ET
+0.79 0.84 0.82 RG 38 307 m 858 307 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 281 Td (S1 \267 Reservierung) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 281 Td (US01/02 \267 AP 1.2 \267 1,75 h. Bei konkurrierenden Anfragen f\374r dasselbe) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 259 Td (Ger\344t wird nur eine gespeichert. Danach sinkt die freie St\374ckzahl.) Tj ET
+0.79 0.84 0.82 RG 38 246 m 858 246 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 220 Td (S1 \267 Zugriff) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 220 Td (US02/05 \267 AP 1.3 \267 1,5 h. Zwei Konten sehen nur eigene Buchungen.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 198 Td (Auch beim direkten Aufruf fremder Buchungen bleiben Details verborgen.) Tj ET
+0.79 0.84 0.82 RG 38 185 m 858 185 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 159 Td (S2 \267 \334bergabe) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 159 Td (US03/05 \267 AP 2.1 und 2.2 \267 je 1,5 h. Nur die Verwaltung gibt Ger\344te aus.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 137 Td (Nach der R\374ckgabe bleibt ein fehlendes Kabel sichtbar.) Tj ET
+0.79 0.84 0.82 RG 38 124 m 858 124 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 98 Td (S2 \267 Sperre) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 98 Td (US04/05 \267 AP 2.3 \267 1,5 h. Defekte Ger\344te sind nicht neu buchbar.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 76 Td (Betroffene Reservierungen bleiben f\374r die Verwaltung sichtbar.) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Kernumfang laut PO \267 US11 in den Paketwerten enthalten \267 Stunden je Paket nur einmal z\344hlen) Tj ET
+0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (2 / 5) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2292 >>
+stream
+0.97 0.98 0.97 rg 0 0 900 510 re f
+0.02 0.28 0.26 rg 0 497 900 13 re f
+0.05 0.15 0.21 rg BT /F2 13 Tf 38 460 Td (HTL-VERLEIH     /     GRUPPE 4     /     17.12.2026) Tj ET
+0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (\304NDERUNGEN    /    VORSCHL\304GE DES PO) Tj ET
+0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (F\374nf Kundenmeldungen und ihre Folgen) Tj ET
+0.79 0.84 0.82 RG 38 368 m 858 368 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 342 Td (A \267 US03/05) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 342 Td (QR als Soll verschieben. 2\2263 h \374berschreiten den Rest. Scan ordnet) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 320 Td (Ger\344t und Zubeh\366r zu, Kennung dient als Ersatz. Kaution extern kl\344ren.) Tj ET
+0.79 0.84 0.82 RG 38 307 m 858 307 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 281 Td (B \267 US08) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 281 Td (Muss-Vorschlag f\374r Februar. Die Verwaltung genehmigt mehrw\366chige) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 259 Td (Anfragen oder lehnt sie begr\374ndet ab. Kein Zeitraum wird doppelt belegt.) Tj ET
+0.79 0.84 0.82 RG 38 246 m 858 246 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 220 Td (C \267 US07) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 220 Td (Kann, 1\2261,5 h nach Sprint 3. Bei elf freien Laptops keine Zusage f\374r zw\366lf.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 198 Td (Einzelkontingent kl\344ren. Automatische Semester-Serien entfallen.) Tj ET
+0.79 0.84 0.82 RG 38 185 m 858 185 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 159 Td (Y \267 US10) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 159 Td (Muss-Vorschlag. Fr\374he Demo mit Fehlteil und Kundenfeedback im Review.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 137 Td (15\22625 Personenminuten Vorbereitung im Unterricht. Durchf\374hrung offen.) Tj ET
+0.79 0.84 0.82 RG 38 124 m 858 124 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 98 Td (Z \267 US11) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 98 Td (Muss-Vorschlag f\374r alle Kernpakete. Tastatur, Fokus, Screenreader und) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 76 Td (Textstatus pr\374fen. Zus\344tze von 0,75 h und 0,5 h sind einkalkuliert.) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (US08, US10 und US11 warten auf dokumentierte Teamfreigabe. Quelle: product-backlog.md) Tj ET
+0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (3 / 5) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2051 >>
+stream
+0.97 0.98 0.97 rg 0 0 900 510 re f
+0.02 0.28 0.26 rg 0 497 900 13 re f
+0.05 0.15 0.21 rg BT /F2 13 Tf 38 460 Td (HTL-VERLEIH     /     GRUPPE 4     /     17.12.2026) Tj ET
+0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (PRODUKTPLAN    /    KAPAZIT\304T) Tj ET
+0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (Was passt in drei Wochen?) Tj ET
+0.79 0.84 0.82 RG 38 368 m 858 368 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 342 Td (Sprint 1 \267 6 h) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 342 Td (Ziel und Increment: nutzbarer Katalog mit gesch\374tzter Buchung.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 320 Td (AP 1.1\2261.3 ergeben 4,5 h. Grundger\374st und Testkonten vorausgesetzt.) Tj ET
+0.79 0.84 0.82 RG 38 291.75 m 858 291.75 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 265.75 Td (Sprint 2 \267 6 h) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 265.75 Td (Ziel und Increment: nachvollziehbare \334bergaben mit Defektsperre.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 243.75 Td (AP 2.1\2262.3 ergeben 4,5 h und setzen Buchungen und Rollen voraus.) Tj ET
+0.79 0.84 0.82 RG 38 215.5 m 858 215.5 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 189.5 Td (Sprint 3 \267 4,25\2265,25 h) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 189.5 Td (Ziel und Increment: gepr\374fter Langzeitverleih und \334bergabe.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 167.5 Td (US08 in AP 3.2 mit 1,75\2262,25 h. AP 3.3 mit 1\2261,5 h f\374r Gesamttest) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 145.5 Td (und \334bergabe. Leihfrist, Freigabe und Bestand sind zu kl\344ren.) Tj ET
+0.79 0.84 0.82 RG 38 139.25 m 858 139.25 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 113.25 Td (Gesamt) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 113.25 Td (3 \327 2 h je Woche. Je 1,5 h f\374r Scrum, Integration und Puffer enthalten.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 91.25 Td (16,25\22617,25 von 18 Personenstunden verplant. Rest 0,75\2261,75 h.) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Planwerte f\374r eine sp\344tere Umsetzung \267 Quelle: sprint-plan.md) Tj ET
+0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (4 / 5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2274 >>
+stream
+0.97 0.98 0.97 rg 0 0 900 510 re f
+0.02 0.28 0.26 rg 0 497 900 13 re f
+0.05 0.15 0.21 rg BT /F2 13 Tf 38 460 Td (HTL-VERLEIH     /     GRUPPE 4     /     17.12.2026) Tj ET
+0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (ABSCHLUSS    /    ENTSCHEIDUNGSBEDARF) Tj ET
+0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (Was bleibt offen?) Tj ET
+0.79 0.84 0.82 RG 38 368 m 858 368 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 342 Td (Bei \334berhang) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 342 Td (Ohne Einsparungen ergeben sich 6,75 h und 6,5 h. Laut Sebastian stimmt) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 320 Td (Stefan dann dem Verschieben von Kategorieanzahl und separater) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 298 Td (Freigabemaske zu. Einsparung nachsch\344tzen, Kernpr\374fungen erhalten.) Tj ET
+0.79 0.84 0.82 RG 38 291.75 m 858 291.75 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 265.75 Td (Weitere W\374nsche) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 265.75 Td (US06 \267 Soll, 1,25 h. R\374ckgabefrist als Text im Konto anzeigen.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 243.75 Td (Der Rest reicht im oberen Aufwandsszenario nicht. US09 \267 Kann, sp\344ter.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 221.75 Td (Nur aggregierte Nutzungszahlen ausgeben. Anteil in AP 3.3 noch offen.) Tj ET
+0.79 0.84 0.82 RG 38 215.5 m 858 215.5 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 189.5 Td (\334bergabeziel) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 189.5 Td (29. J\344nner 2027 als Planannahme. Ersten Februartermin, Ausleihdauer) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 167.5 Td (und ausgabebereite Messger\344te best\344tigen. GPS entf\344llt, weil der) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 145.5 Td (Standort weder Verf\374gbarkeit noch Zustand belegt.) Tj ET
+0.79 0.84 0.82 RG 38 139.25 m 858 139.25 l S
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 113.25 Td (Vorhanden und offen) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 113.25 Td (Backlog, Paketplan und \304nderungsprotokoll liegen vor. Board-Abgleich,) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 91.25 Td (Teamfreigaben, Eventnachweise und Gesamtabgabe bleiben zu pr\374fen.) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Gruppe 4 \267 Stand vor der Abschlussrunde \267 Trello: mp3ohjPP) Tj ET
+0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (5 / 5) Tj ET
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000141 00000 n 
+0000000238 00000 n 
+0000000340 00000 n 
+0000000476 00000 n 
+0000002691 00000 n 
+0000002827 00000 n 
+0000005160 00000 n 
+0000005297 00000 n 
+0000007641 00000 n 
+0000007779 00000 n 
+0000009882 00000 n 
+0000010020 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+12346
+%%EOF
