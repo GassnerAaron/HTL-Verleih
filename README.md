@@ -18,6 +18,19 @@ Eine Web-Anwendung für die HTL planen, in der Schüler und Lehrpersonen verfüg
 
 **Dokumentation:** [Projektjournal mit Rollen, Sprintstand und Abgaben](dokumentation/Projektjournal.md). Trello ist das laufende Board; GitHub enthält die versionierten Unterlagen.
 
+## Übergabe · Unterrichts-Sprint 3 · 17.12.2026
+
+Die folgenden Unterlagen zeigen den Arbeitsstand vor der Abschlussrunde. Der [Scrum-Stand für Gruppe 4](dokumentation/sprint-3/scrum-protokoll.md) trennt belegte Rückmeldungen, offene Freigaben und Vorschläge von Codex.
+
+| Unterlage | Stand und Quellen |
+|---|---|
+| [Projektplanung als PDF](dokumentation/sprint-3/projektplanung.pdf) | Kurzfassung für die Übergabe aus [Product Backlog](dokumentation/sprint-2/product-backlog.md), [Sprintplan](dokumentation/sprint-2/sprint-plan.md) und [Änderungsprotokoll als PDF](dokumentation/sprint-2/aenderungsprotokoll.pdf). Die Zahlen sind Planwerte. |
+| [Review und Retro als PDF](dokumentation/sprint-3/review-retro.pdf) | Offene Nachweise für alle drei Unterrichts-Sprints. Quellen sind die Protokolle für [Sprint 1](dokumentation/sprint-1/scrum-protokoll.md), [Sprint 2](dokumentation/sprint-2/scrum-protokoll.md) und [Sprint 3](dokumentation/sprint-3/scrum-protokoll.md). |
+| [Präsentationsentwurf als PDF](dokumentation/sprint-3/praesentationsentwurf.pdf) | Fünf Minuten mit Live-Board und drei Sprechrollen. [Probe und Endfassung](https://trello.com/c/ssuZQwq5) offen. |
+| [Persönliche Reflexionen](https://trello.com/c/2vJyuW6Q) | Je ein PDF in eigenen Worten mit eigenem Commit. Die Nachweise sind noch zu ergänzen. |
+
+Frühere Grundlagen: [Kundenauftrag und MoSCoW](dokumentation/sprint-1/kundenauftrag-moscow.md), [ursprünglicher Aufwandsplan](dokumentation/sprint-1/sprintplan-aufwand.md) und [Backlog-Priorisierung](dokumentation/Backlog-Priorisierung.md). Für Änderungen ab Sprint 2 gelten die oben verlinkten neueren Planungsstände. [Abschlusskarte und Abgabeprüfung](https://trello.com/c/nLp6Kat5).
+
 ## Rahmen
 
 - Drei Sprints zu je einer Woche. Kapazität für die geplante Umsetzung: 3 Personen × 2 h = **6 Teamstunden je Sprint**, insgesamt **18 Stunden**.
@@ -32,7 +45,7 @@ Eine Web-Anwendung für die HTL planen, in der Schüler und Lehrpersonen verfüg
 3. **Sprintplanung:** Je Sprint Ziel, Sprint Backlog, geplantes Increment und Abnahme festhalten. Rollen, Events und Definition of Done beim Kick-off vereinbaren.
 4. **Übergabe:** PDFs und Präsentation strukturieren, Board live zeigen, persönliche Reflexionen ergänzen.
 
-## Vorschlag für die Priorisierung
+## Ursprünglicher Vorschlag für die Priorisierung · Sprint 1
 
 - **Zuerst:** Verfügbarkeit für einen Zeitraum, Reservierungsanfrage, Ausgabe und Rückgabe mit Zubehörprüfung, sofortige Sperre defekter Geräte.
 - **Danach prüfen:** Sammelanfrage für Klassen, längere Leihfristen mit Freigabe, Rückgabeerinnerungen, Schadensmeldung, anonymisierte Auslastung.
