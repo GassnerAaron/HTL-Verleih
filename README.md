@@ -20,12 +20,12 @@ Eine Web-Anwendung für die HTL planen, in der Schüler und Lehrpersonen verfüg
 
 ## Übergabe · Unterrichts-Sprint 3 · 17.12.2026
 
-Die folgenden Unterlagen zeigen den Arbeitsstand vor der Abschlussrunde. Der [Scrum-Stand für Gruppe 4](dokumentation/sprint-3/scrum-protokoll.md) trennt belegte Rückmeldungen, offene Freigaben und Vorschläge von Codex.
+Die folgenden Unterlagen zeigen den dokumentierten Arbeitsstand. Der [Scrum-Stand für Gruppe 4](dokumentation/sprint-3/scrum-protokoll.md) trennt belegte Rückmeldungen, offene Freigaben und Vorschläge von Codex.
 
 | Unterlage | Stand und Quellen |
 |---|---|
 | [Projektplanung als PDF](dokumentation/sprint-3/projektplanung.pdf) | Kurzfassung für die Übergabe aus [Product Backlog](dokumentation/sprint-2/product-backlog.md), [Sprintplan](dokumentation/sprint-2/sprint-plan.md) und [Änderungsprotokoll als PDF](dokumentation/sprint-2/aenderungsprotokoll.pdf). Die Zahlen sind Planwerte. |
-| [Review und Retro als PDF](dokumentation/sprint-3/review-retro.pdf) | Offene Nachweise für alle drei Unterrichts-Sprints. Quellen sind die Protokolle für [Sprint 1](dokumentation/sprint-1/scrum-protokoll.md), [Sprint 2](dokumentation/sprint-2/scrum-protokoll.md) und [Sprint 3](dokumentation/sprint-3/scrum-protokoll.md). |
+| [Review und Retro als PDF](dokumentation/sprint-3/review-retro.pdf) | Sprint 3 mit bestätigter Zusammenfassung und Retro-Maßnahme. Für Sprint 1 und 2 sind die Nachweise offen. Quellen sind die Protokolle für [Sprint 1](dokumentation/sprint-1/scrum-protokoll.md), [Sprint 2](dokumentation/sprint-2/scrum-protokoll.md) und [Sprint 3](dokumentation/sprint-3/scrum-protokoll.md). |
 | [Präsentationsentwurf als PDF](dokumentation/sprint-3/praesentationsentwurf.pdf) | Fünf Minuten mit Live-Board und drei Sprechrollen. [Probe und Endfassung](https://trello.com/c/ssuZQwq5) offen. |
 | [Persönliche Reflexionen](https://trello.com/c/2vJyuW6Q) | Je ein PDF in eigenen Worten mit eigenem Commit. Die Nachweise sind noch zu ergänzen. |
 
