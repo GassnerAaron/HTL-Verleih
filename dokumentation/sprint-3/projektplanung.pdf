@@ -12,15 +12,15 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510]  /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2164 >>
+<< /Length 2174 >>
 stream
 0.97 0.98 0.97 rg 0 0 900 510 re f
 0.02 0.28 0.26 rg 0 497 900 13 re f
 0.05 0.15 0.21 rg BT /F2 13 Tf 38 460 Td (HTL-VERLEIH     /     GRUPPE 4     /     17.12.2026) Tj ET
-0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (\334BERGABE    /    PLANUNGSENTWURF) Tj ET
+0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (\334BERGABE    /    PROJEKTPLANUNG) Tj ET
 0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (Ger\344teausleihe an der HTL) Tj ET
 0.79 0.84 0.82 RG 38 368 m 858 368 l S
 0.02 0.35 0.31 rg BT /F2 16 Tf 38 342 Td (Auftrag) Tj ET
@@ -40,12 +40,12 @@ stream
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 113.25 Td (Kriterien, Berechtigungen, Integration und Barrierefreiheit pr\374fen.) Tj ET
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 91.25 Td (Vorf\374hrbaren Stand und Testergebnisse belegen. F\374r die Schulplanung) Tj ET
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 69.25 Td (Unterlagen gegenlesen, Git-Nachweis und Karte abgleichen.) Tj ET
-0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Mit Codex erstellte Zusammenfassung \267 Quellen im Repo unter dokumentation/sprint-2/) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Zusammenfassung mit Codex \267 Quellen: Product Backlog und Sprintplan in dokumentation/sprint-3/) Tj ET
 0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (1 / 5) Tj ET
 endstream
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510]  /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
 << /Length 2282 >>
@@ -80,15 +80,15 @@ stream
 endstream
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510]  /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 2292 >>
+<< /Length 2258 >>
 stream
 0.97 0.98 0.97 rg 0 0 900 510 re f
 0.02 0.28 0.26 rg 0 497 900 13 re f
 0.05 0.15 0.21 rg BT /F2 13 Tf 38 460 Td (HTL-VERLEIH     /     GRUPPE 4     /     17.12.2026) Tj ET
-0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (\304NDERUNGEN    /    VORSCHL\304GE DES PO) Tj ET
+0.02 0.35 0.31 rg BT /F2 13 Tf 510 460 Td (\304NDERUNGEN    /    PRIORIT\304TEN) Tj ET
 0.05 0.15 0.21 rg BT /F2 32 Tf 38 403 Td (F\374nf Kundenmeldungen und ihre Folgen) Tj ET
 0.79 0.84 0.82 RG 38 368 m 858 368 l S
 0.02 0.35 0.31 rg BT /F2 16 Tf 38 342 Td (A \267 US03/05) Tj ET
@@ -96,7 +96,7 @@ stream
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 320 Td (Ger\344t und Zubeh\366r zu, Kennung dient als Ersatz. Kaution extern kl\344ren.) Tj ET
 0.79 0.84 0.82 RG 38 307 m 858 307 l S
 0.02 0.35 0.31 rg BT /F2 16 Tf 38 281 Td (B \267 US08) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 281 Td (Muss-Vorschlag f\374r Februar. Die Verwaltung genehmigt mehrw\366chige) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 281 Td (Muss f\374r Februar. Die Verwaltung genehmigt mehrw\366chige) Tj ET
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 259 Td (Anfragen oder lehnt sie begr\374ndet ab. Kein Zeitraum wird doppelt belegt.) Tj ET
 0.79 0.84 0.82 RG 38 246 m 858 246 l S
 0.02 0.35 0.31 rg BT /F2 16 Tf 38 220 Td (C \267 US07) Tj ET
@@ -104,18 +104,18 @@ stream
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 198 Td (Einzelkontingent kl\344ren. Automatische Semester-Serien entfallen.) Tj ET
 0.79 0.84 0.82 RG 38 185 m 858 185 l S
 0.02 0.35 0.31 rg BT /F2 16 Tf 38 159 Td (Y \267 US10) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 159 Td (Muss-Vorschlag. Fr\374he Demo mit Fehlteil und Kundenfeedback im Review.) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 159 Td (Muss. Fr\374he Demo mit Fehlteil und Kundenfeedback im Review.) Tj ET
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 137 Td (15\22625 Personenminuten Vorbereitung im Unterricht. Durchf\374hrung offen.) Tj ET
 0.79 0.84 0.82 RG 38 124 m 858 124 l S
 0.02 0.35 0.31 rg BT /F2 16 Tf 38 98 Td (Z \267 US11) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 98 Td (Muss-Vorschlag f\374r alle Kernpakete. Tastatur, Fokus, Screenreader und) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 98 Td (Muss f\374r alle Kernpakete. Tastatur, Fokus, Screenreader und) Tj ET
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 76 Td (Textstatus pr\374fen. Zus\344tze von 0,75 h und 0,5 h sind einkalkuliert.) Tj ET
-0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (US08, US10 und US11 warten auf dokumentierte Teamfreigabe. Quelle: product-backlog.md) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (US08, US10 und US11 wurden am 17.12. gemeinsam best\344tigt. Quelle: product-backlog.md) Tj ET
 0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (3 / 5) Tj ET
 endstream
 endobj
 11 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510]  /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
 endobj
 12 0 obj
 << /Length 2051 >>
@@ -147,10 +147,10 @@ stream
 endstream
 endobj
 13 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 510]  /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
 endobj
 14 0 obj
-<< /Length 2274 >>
+<< /Length 2233 >>
 stream
 0.97 0.98 0.97 rg 0 0 900 510 re f
 0.02 0.28 0.26 rg 0 497 900 13 re f
@@ -173,10 +173,10 @@ stream
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 167.5 Td (und ausgabebereite Messger\344te best\344tigen. GPS entf\344llt, weil der) Tj ET
 0.05 0.15 0.21 rg BT /F1 16 Tf 222 145.5 Td (Standort weder Verf\374gbarkeit noch Zustand belegt.) Tj ET
 0.79 0.84 0.82 RG 38 139.25 m 858 139.25 l S
-0.02 0.35 0.31 rg BT /F2 16 Tf 38 113.25 Td (Vorhanden und offen) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 113.25 Td (Backlog, Paketplan und \304nderungsprotokoll liegen vor. Board-Abgleich,) Tj ET
-0.05 0.15 0.21 rg BT /F1 16 Tf 222 91.25 Td (Teamfreigaben, Eventnachweise und Gesamtabgabe bleiben zu pr\374fen.) Tj ET
-0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Gruppe 4 \267 Stand vor der Abschlussrunde \267 Trello: mp3ohjPP) Tj ET
+0.02 0.35 0.31 rg BT /F2 16 Tf 38 113.25 Td (Abschluss) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 113.25 Td (Plan, Backlog und Sprint-3-Retro sind dokumentiert. Offen bleiben) Tj ET
+0.05 0.15 0.21 rg BT /F1 16 Tf 222 91.25 Td (Nachweise f\374r fr\374here Reviews, die Demo und die Abgabe.) Tj ET
+0.05 0.15 0.21 rg BT /F1 13 Tf 38 29 Td (Gruppe 4 \267 HTL-Verleih \267 Stand 17.12.2026) Tj ET
 0.05 0.15 0.21 rg BT /F2 13 Tf 814 29 Td (5 / 5) Tj ET
 endstream
 endobj
@@ -188,17 +188,17 @@ xref
 0000000141 00000 n 
 0000000238 00000 n 
 0000000340 00000 n 
-0000000476 00000 n 
-0000002691 00000 n 
-0000002827 00000 n 
-0000005160 00000 n 
-0000005297 00000 n 
-0000007641 00000 n 
-0000007779 00000 n 
-0000009882 00000 n 
-0000010020 00000 n 
+0000000477 00000 n 
+0000002702 00000 n 
+0000002839 00000 n 
+0000005172 00000 n 
+0000005310 00000 n 
+0000007620 00000 n 
+0000007759 00000 n 
+0000009862 00000 n 
+0000010001 00000 n 
 trailer
 << /Size 15 /Root 1 0 R >>
 startxref
-12346
+12286
 %%EOF
