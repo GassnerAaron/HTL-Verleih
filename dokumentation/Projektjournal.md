@@ -108,6 +108,10 @@ Die Langzeitausleihe hat wegen des erwarteten Messgerätebedarfs im Februar Vorr
 
 Die Übergabe ist für den 29.01.2027 geplant. Erster Ausleihtermin, Leihdauer und verfügbarer Bestand sind noch offen.
 
+## Unterrichts-Sprint 3 · Review und Retro
+
+Aaron bestätigte die Teambesprechung mit Stefan und Sebastian. Die Langzeitausleihe hat wegen des Bedarfs im Februar Vorrang. Der Plan umfasst 16,25–17,25 Personenstunden. Klare Rollen und gegenseitige Kontrolle halfen beim Abgleich. Entscheidungen sollen früher dokumentiert werden. Aaron prüft am Ende jeder Einheit die Trello-Checklisten, Git-Commits und Unterlagen. [Ergebnisprotokoll](sprint-3/scrum-protokoll.md) · [PDF aller drei Nachweisstände](sprint-3/review-retro.pdf)
+
 ## Pro Sprint dokumentieren
 
 1. **Planning:** Zeitraum, Sprintziel, verfügbare Stunden, ausgewählte Karten und erwartetes Ergebnis.
