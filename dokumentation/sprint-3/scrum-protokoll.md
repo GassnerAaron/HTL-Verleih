@@ -11,6 +11,11 @@ Zielvorschlag für das Planning: Ein anderes Team kann die Geräteausleihe anhan
 3. **Herkunft der Entscheidungen.** Laut [Sebastians Rückmeldung](https://trello.com/c/aTqIbKWt) stimmt Stefan bei Überhang dem Verschieben der Stückzahlanzeige je Kategorie und der separaten Freigabemaske zu. Die Einsparungen von 0,75 und 0,5 h sind nachzuschätzen. Der 29.01.2027 ist ein Übergabeziel. Erster Ausleihtermin, Dauer und Bestand sind offen. Codex schlägt hier Sprintziel, Kürzung, Aufgabenverteilung und Sprechzeiten vor. Die Teamentscheidung dazu steht aus.
 4. **Kürzung und Präsentation.** Stefan verdichtet die fünf Änderungen auf Priorität, Begründung und offene Regel. Sebastian kürzt auf drei Sprintzeilen, Risiken und einen Prüffall. Aaron führt durch Board, Entscheidungsstand und Übergabe. Die ausführlichen Belege bleiben verlinkt.
 
+## Vorschlag von Codex für die Nachbesprechung
+
+- **Review:** Anhand von US02, US03 und US05 Reservierung, Schutz fremder Buchungsdaten und Rückgabe ohne Ladekabel zeigen. Welche Änderung ergibt sich aus dem Feedback? Tatsächliche Rückmeldung und Entscheidung mit Datum erfassen.
+- **Retro:** Die Übergabe vom priorisierten Backlog zum technischen Plan ist über die verlinkten Commits nachvollziehbar. Auf Karte 31 weichen Kartenstatus und Checkliste voneinander ab. Vorschlag zur Abstimmung: Aaron prüft vor dem Abschluss einer Karte mit der zuständigen Person die Checkliste und verlinkt den Ergebnisnachweis. Die Maßnahme ist noch nicht vereinbart.
+
 ## Ablaufvorschlag für zwei Einheiten
 
 | Dauer | Arbeit und Ergebnis |
@@ -32,7 +37,7 @@ Zielvorschlag für das Planning: Ein anderes Team kann die Geräteausleihe anhan
 
 ## Abgleich und Abschluss
 
-- **Belegt:** [Product Backlog](../sprint-2/product-backlog.md), [technischer Plan](../sprint-2/sprint-plan.md), [Änderungsprotokoll](../sprint-2/aenderungsprotokoll.pdf). Die Trello-Karten [29](https://trello.com/c/7XxmEEKb) und [30](https://trello.com/c/aTqIbKWt) verlinken die Commits f968f3e und ae2acc7. Karte 30 steht auf Done, 29 und 31 auf To Do beim ersten Abgleich.
+- **Belegt:** [Product Backlog](../sprint-2/product-backlog.md), [technischer Plan](../sprint-2/sprint-plan.md), [Änderungsprotokoll](../sprint-2/aenderungsprotokoll.pdf). Die Trello-Karten [29](https://trello.com/c/7XxmEEKb) und [30](https://trello.com/c/aTqIbKWt) verlinken die Commits f968f3e und ae2acc7. Beim Folgeabgleich am 17.12. stehen die Karten 29, 30 und 31 auf Done. Auf Karte 31 sind alle vier Checklistenpunkte offen (0/4): Review-Feedback, Verbesserungsmaßnahme, Repo-/Board-Abgleich und Teilabgabe. Sebastians Kommentar vom 10.12. belegt die Demo-Vorbereitung. Die Karte enthält keinen Anhang mit Ergebnisprotokoll.
 - **Board-Konflikt:** Die dritte Produktliste führt noch US06, US07 und US09 in den Paketen. Der technische Plan priorisiert US08 und AP 3.3 mit Abschlusstest und Übergabe. Nach Teamentscheidung Liste und Pakete abgleichen. Nur den separat ermittelten US09-Anteil freirechnen.
 - **Offen:** [Planung](https://trello.com/c/kK423Iwm), [eigene Reflexionen](https://trello.com/c/2vJyuW6Q), [Probe](https://trello.com/c/ssuZQwq5) und [Abschluss](https://trello.com/c/nLp6Kat5). Für Sprint 3 sind Durchführung und Teilnahme an Planning, Review und Retro sowie Ergebnisse und Abgabe noch unbelegt. Bei jedem Event tatsächliches Datum, Beteiligte, Ergebnis und Link ergänzen. Für die Retro eine konkrete Maßnahme mit Zuständigkeit vereinbaren.
 - **Abgabe:** Reinen Lesezugriff für AL und BN auf beiden Systemen prüfen. [Repository](https://github.com/GassnerAaron/HTL-Verleih) und [Board](https://trello.com/b/mp3ohjPP/itp-sas-verleih) sind die Abgabelinks. Für die Teilabgaben und die Gesamtabgabe liegt hier kein Versandnachweis vor. Der Teams-Post enthält die Aufgabenstellung.
