@@ -11,10 +11,17 @@ Zielvorschlag für das Planning: Ein anderes Team kann die Geräteausleihe anhan
 3. **Herkunft der Entscheidungen.** Laut [Sebastians Rückmeldung](https://trello.com/c/aTqIbKWt) stimmt Stefan bei Überhang dem Verschieben der Stückzahlanzeige je Kategorie und der separaten Freigabemaske zu. Die Einsparungen von 0,75 und 0,5 h sind nachzuschätzen. Der 29.01.2027 ist ein Übergabeziel. Erster Ausleihtermin, Dauer und Bestand sind offen. Codex schlägt hier Sprintziel, Kürzung, Aufgabenverteilung und Sprechzeiten vor. Die Teamentscheidung dazu steht aus.
 4. **Kürzung und Präsentation.** Stefan verdichtet die fünf Änderungen auf Priorität, Begründung und offene Regel. Sebastian kürzt auf drei Sprintzeilen, Risiken und einen Prüffall. Aaron führt durch Board, Entscheidungsstand und Übergabe. Die ausführlichen Belege bleiben verlinkt.
 
-## Vorschlag von Codex für die Nachbesprechung
+## Review und Retrospektive · Unterrichts-Sprint 3
 
-- **Review:** Anhand von US02, US03 und US05 Reservierung, Schutz fremder Buchungsdaten und Rückgabe ohne Ladekabel zeigen. Welche Änderung ergibt sich aus dem Feedback? Tatsächliche Rückmeldung und Entscheidung mit Datum erfassen.
-- **Retro:** Die Übergabe vom priorisierten Backlog zum technischen Plan ist über die verlinkten Commits nachvollziehbar. Auf Karte 31 weichen Kartenstatus und Checkliste voneinander ab. Vorschlag zur Abstimmung: Aaron prüft vor dem Abschluss einer Karte mit der zuständigen Person die Checkliste und verlinkt den Ergebnisnachweis. Die Maßnahme ist noch nicht vereinbart.
+**Quelle und Beteiligte:** Aaron Gassner hat das Gespräch mit Stefan Reisinger und Sebastian Sitz als durchgeführt gemeldet und die von Codex vorbereitete Zusammenfassung zur Aufnahme freigegeben. Die folgenden Punkte geben die Ergebnisse sinngemäß wieder.
+
+**Review.** Die fünf Kundenmeldungen sind im [Product Backlog](product-backlog.md) berücksichtigt. US08 (Langzeitausleihe), US10 (Frühdemo) und US11 (Barrierefreiheit) sind gemeinsam als Muss bestätigt. Wegen des Messgerätebedarfs im Februar erhält die Langzeitausleihe Vorrang. Sammelanfragen und Nutzungsauswertung folgen später. Der [Sprintplan](sprint-plan.md) sieht insgesamt 16,25 bis 17,25 von 18 Personenstunden vor. Die dritte Produktliste auf Trello entspricht jetzt diesem Plan.
+
+**Retrospektive.** Die klare Rollenverteilung, gemeinsame Priorisierung und gegenseitige Prüfung der Dokumentation halfen, Abweichungen zwischen Board und Repository zu erkennen. Entscheidungen sollen früher festgehalten werden.
+
+**Vereinbarte Maßnahme.** Aaron Gassner prüft als Scrum Master am Ende jeder Einheit die Trello-Checklisten, Git-Commits und Dokumentation auf Übereinstimmung.
+
+**Nachweisgrenze.** Die Zusammenfassung dokumentiert die Teambesprechung. Eine tatsächlich vorgeführte Testgeräte-Demo, externes Kundenfeedback und eine Teams-Abgabe sind weiterhin offen. [PDF mit dem Stand aller drei Sprints](review-retro.pdf)
 
 ## Ablaufvorschlag für zwei Einheiten
 
@@ -39,7 +46,7 @@ Zielvorschlag für das Planning: Ein anderes Team kann die Geräteausleihe anhan
 
 - **Belegt:** [Product Backlog](../sprint-2/product-backlog.md), [technischer Plan](../sprint-2/sprint-plan.md), [Änderungsprotokoll](../sprint-2/aenderungsprotokoll.pdf). Die Trello-Karten [29](https://trello.com/c/7XxmEEKb) und [30](https://trello.com/c/aTqIbKWt) verlinken die Commits f968f3e und ae2acc7. Beim Folgeabgleich am 17.12. stehen die Karten 29, 30 und 31 auf Done. Auf Karte 31 sind alle vier Checklistenpunkte offen (0/4): Review-Feedback, Verbesserungsmaßnahme, Repo-/Board-Abgleich und Teilabgabe. Sebastians Kommentar vom 10.12. belegt die Demo-Vorbereitung. Die Karte enthält keinen Anhang mit Ergebnisprotokoll.
 - **Produkt-Sprint 3 abgeglichen.** [Sebastians Sprintplan](sprint-plan.pdf) und [Trello-Ziel](https://trello.com/c/xowDamKj) stimmen überein. [AP 3.2](https://trello.com/c/qCeWZ6Fw) umfasst Langzeitausleihe (1,75–2,25 h), [AP 3.3](https://trello.com/c/roov7oUI) Abschlusstest und Übergabe (1–1,5 h). Mit 1,5 h gemeinsamer Zeit sind 4,25–5,25 Personenstunden geplant. US06, US07 und US09 folgen später. Alle drei Karten verlinken [Sebastians Commit](https://github.com/GassnerAaron/HTL-Verleih/commit/3a4dde1bfa29cd38fe22cdee082ad7dbbeb8630b). Der Demoablauf ist vorbereitet. Die Durchführung bleibt gesondert nachzuweisen.
-- **Offen:** [Planung](https://trello.com/c/kK423Iwm), [eigene Reflexionen](https://trello.com/c/2vJyuW6Q), [Probe](https://trello.com/c/ssuZQwq5) und [Abschluss](https://trello.com/c/nLp6Kat5). Für Sprint 3 sind Durchführung und Teilnahme an Planning, Review und Retro sowie Ergebnisse und Abgabe noch unbelegt. Bei jedem Event tatsächliches Datum, Beteiligte, Ergebnis und Link ergänzen. Für die Retro eine konkrete Maßnahme mit Zuständigkeit vereinbaren.
+- **Offen:** [Planung](https://trello.com/c/kK423Iwm), [eigene Reflexionen](https://trello.com/c/2vJyuW6Q), [Probe](https://trello.com/c/ssuZQwq5) und [Abschluss](https://trello.com/c/nLp6Kat5). Der Nachweis zum Planning und der Abgabestatus sind offen.
 - **Abgabe:** Reinen Lesezugriff für AL und BN auf beiden Systemen prüfen. [Repository](https://github.com/GassnerAaron/HTL-Verleih) und [Board](https://trello.com/b/mp3ohjPP/itp-sas-verleih) sind die Abgabelinks. Für die Teilabgaben und die Gesamtabgabe liegt hier kein Versandnachweis vor. Der Teams-Post enthält die Aufgabenstellung.
 
 Grundlagen: Scrum-Projekt_Sprint3.pdf, S. 4–9, und Offene-Fragen_Sprint2.pdf, S. 5. Alle Zeitblöcke sind Planwerte.
