@@ -1,6 +1,6 @@
 # HTL-Verleih · Projektjournal
 
-Stand: 03.12.2026 · ITP · 4AHIT · Schuljahr 2026/27
+Stand: 17.12.2026 · ITP · 4AHIT · Schuljahr 2026/27
 
 ## Team und Verantwortlichkeiten
 
@@ -90,6 +90,23 @@ GitHub-Repository: https://github.com/GassnerAaron/HTL-Verleih
 Trello-Arbeitsboard: https://trello.com/b/mp3ohjPP/itp-sas-verleih
 Projektjournal: https://github.com/GassnerAaron/HTL-Verleih/blob/main/dokumentation/Projektjournal.md
 ~~~
+
+## 17.12.2026 · Produkt-Sprint 3 in Trello abgeglichen
+
+**Sebastian Sitz · Developer · mit Unterstützung von Codex**
+
+Die Trello-Liste heißt jetzt „Produkt-Sprint 3 – Langzeitausleihe, Abschlusstest & Übergabe“. Das [Sprintziel](https://trello.com/c/xowDamKj), beide Arbeitspakete und die [Übergabekarte](https://trello.com/c/kK423Iwm) verlinken den [Sprintplan aus Commit 3a4dde1](https://github.com/GassnerAaron/HTL-Verleih/commit/3a4dde1bfa29cd38fe22cdee082ad7dbbeb8630b).
+
+| Arbeitspaket | Änderung | Planaufwand |
+|---|---|---:|
+| [AP 3.2](https://trello.com/c/qCeWZ6Fw) | Nur Langzeitausleihe (US08) mit Freigabe und Prüfung auf Überschneidungen | 1,75–2,25 h |
+| [AP 3.3](https://trello.com/c/roov7oUI) | Abschlusstest einschließlich Barrierefreiheit (US11) und Übergabe | 1,00–1,50 h |
+| Scrum, Integration und Puffer | Gemeinsame Zeit | 1,50 h |
+| **Gesamt** | **0,75–1,75 h von 6,00 h bleiben frei** | **4,25–5,25 h** |
+
+Die Langzeitausleihe hat wegen des erwarteten Messgerätebedarfs im Februar Vorrang. Die Karte für [Rückgabehinweise (US06)](https://trello.com/c/ilqn3K2a) liegt jetzt im Product Backlog. [Sammelanfragen (US07)](https://trello.com/c/wxV9lWZt) und [Auswertung (US09)](https://trello.com/c/c00WJaq9) bleiben dort für die Zeit nach Sprint 3. Der Aufwand für US09 war bisher nicht separat geschätzt und wurde daher nicht zusätzlich abgezogen.
+
+Die Übergabe ist für den 29.01.2027 geplant. Erster Ausleihtermin, Leihdauer und verfügbarer Bestand sind noch offen.
 
 ## Pro Sprint dokumentieren
 
