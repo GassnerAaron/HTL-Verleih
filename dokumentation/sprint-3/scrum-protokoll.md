@@ -50,4 +50,10 @@ Zielvorschlag für das Planning: Ein anderes Team kann die Geräteausleihe anhan
 - **Abschlusskarte 35:** Review und Retro von Sprint 3 sowie die Unterlagenprüfung sind dokumentiert (2/5). [Eigene Reflexionen](https://trello.com/c/2vJyuW6Q), reine Lesezugriffe und Teams-Abgabe sind noch nachzuweisen. Die [gemeinsame Probe](https://trello.com/c/ssuZQwq5) und der Nachweis zum Planning sind offen.
 - **Abgabe:** Reinen Lesezugriff für AL und BN auf beiden Systemen prüfen. [Repository](https://github.com/GassnerAaron/HTL-Verleih) und [Board](https://trello.com/b/mp3ohjPP/itp-sas-verleih) sind die Abgabelinks. Für die Teilabgaben und die Gesamtabgabe liegt hier kein Versandnachweis vor. Der Teams-Post enthält die Aufgabenstellung.
 
+### Nachweisprüfung vor der Abgabe
+
+- Auf der [Reflexionskarte](https://trello.com/c/2vJyuW6Q) ist [Sebastians eigene Reflexion](reflexion-sebastian-sitz.pdf) mit [Commit 300f8d6](https://github.com/GassnerAaron/HTL-Verleih/commit/300f8d6b94a0e1ead3778b25e87f2d3cb21dad98) belegt. Bei diesem Abgleich fehlen die eigenen PDF-Nachweise von Aaron und Stefan.
+- Die Mitgliederliste des Boards führt Jürgen Altermüller und Christoph Brandner mit der Rolle `member`. Damit ist die Mitgliedschaft belegt. Eine Beschränkung auf Lesen ist auf Trello und GitHub noch nicht bestätigt.
+- Die Endpräsentation enthält die drei Sprechrollen, fünf Minuten Gesamtzeit und den Link zum Live-Board auf Folie 4. Die gemeinsame Probe steht zur Bestätigung aus.
+
 Grundlagen: Scrum-Projekt_Sprint3.pdf, S. 4–9, und Offene-Fragen_Sprint2.pdf, S. 5. Alle Zeitblöcke sind Planwerte.
